@@ -1,6 +1,7 @@
 // ENTREGA (Fase 10): junta vídeo, thumbnail, legendas, roteiro, título e descrição em out/<ep>/
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 const ep = process.argv[2];
 if (!ep) throw new Error("uso: npm run deliver -- <episodio>");
 const E = path.resolve("episodes", ep);
@@ -32,5 +33,10 @@ for (const s of script.shots) {
 const chapterTxt = chapters.length > 2 && tl.duration > 180 ? "\n\nCapítulos:\n" + chapters.map((c) => `${ts(c.t)} ${c.beat[0] + c.beat.slice(1).toLowerCase()}`).join("\n") : "";
 const desc = `${meta.title ?? script.title}\n\n${meta.description ?? ""}${chapterTxt}\n\n${meta.sources?.length ? "Fontes:\n" + meta.sources.map((s) => "• " + s).join("\n") + "\n\n" : ""}Animação 100% feita por código.\n\n${(meta.tags ?? []).map((t) => "#" + t.replace(/\s+/g, "")).join(" ")}\n`;
 fs.writeFileSync(path.join(out, "youtube.txt"), `TÍTULO:\n${meta.title ?? script.title}\n\nALTERNATIVAS:\n${(meta.titleAlternatives ?? []).join("\n")}\n\nDESCRIÇÃO:\n${desc}\nTAGS:\n${(meta.tags ?? []).join(", ")}\n`);
+// MP3 (sempre): mixagem completa + só a narração
+const mixWav = path.resolve("public/episodes", ep, "mix.wav");
+if (fs.existsSync(mixWav)) execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-i", mixWav, "-c:a", "libmp3lame", "-b:a", "320k", path.join(out, `${ep}_audio-completo.mp3`)]);
+const voiceWav = path.join(E, "generated/stems/voice.wav");
+if (fs.existsSync(voiceWav)) execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-i", voiceWav, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "48000", "-c:a", "libmp3lame", "-b:a", "320k", path.join(out, `${ep}_so-narracao.mp3`)]);
 console.log("✔ entrega em", out);
 for (const f of fs.readdirSync(out)) console.log("  ·", f);

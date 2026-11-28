@@ -47,7 +47,7 @@ Se ninguém responder, siga a leitura mais razoável e diga qual foi.
 6. **ANIMAÇÃO** → movimento em toda cena (caminhar, gesticular, olhar, mudar expressão na palavra certa, mexer objetos, câmera, luz). Alterne plano geral, médio, close, detalhe, pan, zoom e tracking. Cortes só quando a narrativa muda. Teste com `npm run render -- <slug> --draft`.
 7. **RENDER** → `npm run render -- <slug>` (1920×1080, 30 fps, AAC estéreo).
 8. **REVISÃO** → `python3 scripts/review.py <slug>`, mais amostras de frames do MP4 (`ffmpeg -ss T -i out/<slug>/<slug>.mp4 -frames:v 1 x.jpg` a cada ~5 s, ver com Read). Corrija, renderize de novo e repita até o `review.md` sair limpo.
-9. **ENTREGA** → `npm run deliver -- <slug>`. Envie ao usuário (SendUserFile): o MP4, `thumbnail.png`, `<slug>.pt-BR.srt`, `roteiro.md`, `narracao_expressiva.txt`, `youtube.txt` e o storyboard. Faça commit e push do episódio (script, shots, meta, timeline) na branch `brasil-story-engine`. Arquivos gerados pesados ficam fora do git.
+9. **ENTREGA** → `npm run deliver -- <slug>`. Envie ao usuário (SendUserFile), **sempre**: o MP4 em qualidade máxima (tamanho não é problema), os **MP3** `<slug>_audio-completo.mp3` e `<slug>_so-narracao.mp3`, `thumbnail.png`, `<slug>.pt-BR.srt`, `roteiro.md`, `narracao_expressiva.txt`, `youtube.txt` e o storyboard. Faça commit e push do episódio (script, shots, meta, timeline) na branch `brasil-story-engine`. Arquivos gerados pesados ficam fora do git.
 
 Atalho, depois de prontos o roteiro e as cenas: `npm run make -- <slug>`.
 
