@@ -62,4 +62,8 @@ export type Expression = {
   tongue: number; // 0..1
   blush: number; // 0..1
   sweat: number; // 0..1
+  eyeSize: number; // tamanho do olho (estilo minimal): 1 normal, >1 arregalado
+  tears: number; // 0..1 chorando
+  asym: number; // 0..1 desconfiança (um olho mais fechado)
+  laugh: number; // 0..1 cabeça balançando de rir
 };

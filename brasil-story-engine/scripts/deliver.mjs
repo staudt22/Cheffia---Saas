@@ -10,6 +10,8 @@ const script = JSON.parse(fs.readFileSync(path.join(E, "script.json"), "utf8"));
 const tl = JSON.parse(fs.readFileSync(path.join(E, "generated/timeline.json"), "utf8"));
 const meta = fs.existsSync(path.join(E, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(E, "meta.json"), "utf8")) : {};
 fs.copyFileSync(path.join(E, "generated/subtitles.srt"), path.join(out, `${ep}.pt-BR.srt`));
+if (fs.existsSync(path.join(E, "generated/narracao_expressiva.txt"))) fs.copyFileSync(path.join(E, "generated/narracao_expressiva.txt"), path.join(out, "narracao_expressiva.txt"));
+for (const st of ["voice", "music", "sfx", "ambience"]) { const p = path.join(E, "generated/stems", `${st}.wav`); if (fs.existsSync(p)) { fs.mkdirSync(path.join(out, "stems"), { recursive: true }); fs.copyFileSync(p, path.join(out, "stems", `${st}.wav`)); } }
 const ts = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 // roteiro
 let md = `# ${script.title}\n\nDuração: ${ts(tl.duration)} · ${tl.shots.length} cenas · ${tl.lines.length} falas\n\n`;

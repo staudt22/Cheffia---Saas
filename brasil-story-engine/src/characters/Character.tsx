@@ -10,9 +10,10 @@ import { CharacterDef, Expression, HandShape, Pose } from "./types";
 import { EXPRESSIONS, ExprRef, POSES, PoseRef, mixPose, resolveExpr, resolvePose, walkPose } from "./library";
 import { PAL, shade } from "../core/color";
 import { blinkAt, clamp, noise, seedOf } from "../core/anim";
+import { STYLE } from "../core/style";
 
 const INK = PAL.ink;
-const OUT = 5; // espessura do contorno
+const OUT = STYLE.outline; // espessura do contorno (preset de estilo)
 const rad = (d: number) => (d * Math.PI) / 180;
 const dir = (a: number) => [Math.sin(rad(a)), Math.cos(rad(a))] as const;
 
@@ -45,12 +46,14 @@ export type CharacterProps = {
   still?: boolean;
   /** sombra no chão */
   shadow?: boolean;
+  /** tremor de medo/nervoso 0..1 */
+  shake?: number;
 };
 
 export const Character: React.FC<CharacterProps> = (props) => {
   const {
     def, frame, x, y, scale = 1, facing = 1, view = "3q", talking = false, walk, wave = 0,
-    holdF, holdB, lift = 0, opacity = 1, still = false, shadow = true,
+    holdF, holdB, lift = 0, opacity = 1, still = false, shadow = true, shake = 0,
   } = props;
   const uid = useId().replace(/:/g, "");
   const seed = seedOf(def.id);
@@ -93,11 +96,11 @@ export const Character: React.FC<CharacterProps> = (props) => {
   const UPPER = 64 * H;
   const FORE = 58 * H;
   const TORSO = 132 * H;
-  const TW = 100 * b.width; // largura no ombro
-  const HW = 90 * b.width; // largura no quadril
+  const TW = STYLE.torsoW * b.width; // largura no ombro
+  const HW = STYLE.hipW * b.width; // largura no quadril
   const hip = { x: 0, y: -(THIGH + SHIN) };
-  const LIMB = 28 * Math.sqrt(b.width);
-  const LEG = 30 * Math.sqrt(b.width);
+  const LIMB = STYLE.limb * Math.sqrt(b.width);
+  const LEG = STYLE.leg * Math.sqrt(b.width);
 
   const legPts = (hipX: number, [h, k]: [number, number]) => {
     const [dx1, dy1] = dir(h);
@@ -142,7 +145,7 @@ export const Character: React.FC<CharacterProps> = (props) => {
   );
 
   const Hand: React.FC<{ p: { x: number; y: number }; ang: number; shape: HandShape; col: string; hold?: React.ReactNode }> = ({ p, ang, shape, col, hold }) => {
-    const r = 15 * Math.sqrt(b.width);
+    const r = STYLE.hand * Math.sqrt(b.width);
     const [dx, dy] = dir(ang);
     return (
       <g>
@@ -170,7 +173,7 @@ export const Character: React.FC<CharacterProps> = (props) => {
   };
 
   const Shoe: React.FC<{ p: { x: number; y: number }; col: string }> = ({ p, col }) => (
-    <g transform={`translate(${p.x},${p.y})`}>
+    <g transform={`translate(${p.x},${p.y}) scale(${STYLE.shoe})`}>
       <path d="M-18,-6 C-20,-22 8,-24 22,-10 C34,-4 36,8 26,10 L-16,10 C-24,10 -22,0 -18,-6 Z" fill={col} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
       <path d="M-18,6 L28,6" stroke={shade(col, 1.5)} strokeWidth={4} strokeLinecap="round" />
     </g>
@@ -210,7 +213,7 @@ export const Character: React.FC<CharacterProps> = (props) => {
       <path d={torsoPath} fill={shirt} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
       <g clipPath={`url(#tc${uid})`}>
         {/* sombra própria: lado de trás mais escuro → volume */}
-        <ellipse cx={-TW * 0.62} cy={hip.y - TORSO / 2} rx={TW * 0.38} ry={TORSO} fill={shade(shirt, 0.82)} />
+        <ellipse cx={-TW * 0.62} cy={hip.y - TORSO / 2} rx={TW * 0.38} ry={TORSO} fill={shade(shirt, 0.82)} opacity={STYLE.shading} />
         {/* cintura / calça aparecendo */}
         {skirt ? (
           <path d={`M${-HW / 2 - 10},${hip.y - 10} L${HW / 2 + 10},${hip.y - 10} L${HW / 2 + 26},${hip.y + 60} L${-HW / 2 - 26},${hip.y + 60} Z`} fill={pants} />
@@ -240,11 +243,11 @@ export const Character: React.FC<CharacterProps> = (props) => {
   );
 
   // cabeça
-  const HS = b.head;
+  const HS = b.head * STYLE.headScale;
   const front = view === "front";
   const fx = front ? 0 : 12; // deslocamento 3/4 dos traços do rosto
   const Head = () => {
-    const hr = { rx: 84, ry: 80 };
+    const hr = { rx: STYLE.headRx, ry: STYLE.headRy };
     const eyeXs = front ? [-30, 30] : [-18 + fx, 32 + fx];
     const eyeY = -4;
     const hair = def.hair.color;
@@ -252,7 +255,7 @@ export const Character: React.FC<CharacterProps> = (props) => {
     const browCol = shade(hair, 0.7);
     const mouthX = front ? 0 : 20 + fx * 0.4;
     const mouthY = 42;
-    const mw = ex.mouthW;
+    const mw = ex.mouthW * STYLE.mouth;
     const mc = ex.mouthCurve;
     const mo = ex.mouthOpen;
     const gx = clamp(gaze[0], -1, 1) * 6;
@@ -315,6 +318,29 @@ export const Character: React.FC<CharacterProps> = (props) => {
           <path key={i} d={`M${ex0 - 14},${eyeY + 4} Q${ex0},${eyeY - 14} ${ex0 + 14},${eyeY + 4}`} fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
         );
       }
+      if (STYLE.eyes === "dot") {
+        const es = ex.eyeSize;
+        const drx = 10.5 * es;
+        const dry = 14 * es;
+        const l2 = clamp(lid + (i === 1 ? ex.asym : 0));
+        const cx = ex0 + gx * 0.7 + (front ? 0 : 3);
+        const cy = eyeY + gy * 0.6 + 2;
+        const cut = dry * 2 * l2;
+        return (
+          <g key={i}>
+            <clipPath id={`e${uid}${i}`}>
+              <rect x={cx - drx - 4} y={cy - dry + cut} width={drx * 2 + 8} height={dry * 2 + 4} />
+            </clipPath>
+            <g clipPath={`url(#e${uid}${i})`}>
+              <ellipse cx={cx} cy={cy} rx={drx} ry={dry} fill={INK} />
+              <circle cx={cx + drx * 0.32} cy={cy - dry * 0.38} r={3.6 * Math.min(1.25, es)} fill="#fff" />
+              {es > 1.15 && <circle cx={cx - drx * 0.3} cy={cy + dry * 0.35} r={1.8} fill="#fff" />}
+            </g>
+            {l2 > 0.12 && l2 < 0.95 && <line x1={cx - drx - 2} y1={cy - dry + cut} x2={cx + drx + 2} y2={cy - dry + cut} stroke={INK} strokeWidth={4} strokeLinecap="round" />}
+            {l2 >= 0.95 && <line x1={cx - drx} y1={cy} x2={cx + drx} y2={cy} stroke={INK} strokeWidth={4.5} strokeLinecap="round" />}
+          </g>
+        );
+      }
       const lidH = ry * 2 * lid;
       return (
         <g key={i}>
@@ -341,7 +367,7 @@ export const Character: React.FC<CharacterProps> = (props) => {
       const inner = side === -1 ? bx + 12 : bx - 12;
       const outer = side === -1 ? bx - 14 : bx + 14;
       return (
-        <path key={`b${i}`} d={`M${outer},${by - a * (side === -1 ? -0.4 : 0.4)} Q${bx},${by - 6} ${inner},${by + a}`} fill="none" stroke={browCol} strokeWidth={7.5} strokeLinecap="round" />
+        <path key={`b${i}`} d={`M${outer},${by - a * (side === -1 ? -0.4 : 0.4)} Q${bx},${by - 6} ${inner},${by + a}`} fill="none" stroke={STYLE.eyes === "dot" ? INK : browCol} strokeWidth={STYLE.brow} strokeLinecap="round" />
       );
     };
 
@@ -373,9 +399,9 @@ export const Character: React.FC<CharacterProps> = (props) => {
       <g>
         {hairBack()}
         {/* orelha */}
-        {!front && <ellipse cx={-70} cy={8} rx={15} ry={21} fill={skin} stroke={INK} strokeWidth={OUT} />}
-        {front && <ellipse cx={-82} cy={8} rx={13} ry={19} fill={skin} stroke={INK} strokeWidth={OUT} />}
-        {front && <ellipse cx={82} cy={8} rx={13} ry={19} fill={skin} stroke={INK} strokeWidth={OUT} />}
+        {STYLE.ears && !front && <ellipse cx={-70} cy={8} rx={15} ry={21} fill={skin} stroke={INK} strokeWidth={OUT} />}
+        {STYLE.ears && front && <ellipse cx={-82} cy={8} rx={13} ry={19} fill={skin} stroke={INK} strokeWidth={OUT} />}
+        {STYLE.ears && front && <ellipse cx={82} cy={8} rx={13} ry={19} fill={skin} stroke={INK} strokeWidth={OUT} />}
         {def.accessories?.earrings && !front && <circle cx={-70} cy={34} r={6} fill={def.accessories.earrings} stroke={INK} strokeWidth={2.5} />}
         <clipPath id={`h${uid}`}>
           <ellipse cx={0} cy={0} rx={hr.rx} ry={hr.ry} />
@@ -383,11 +409,11 @@ export const Character: React.FC<CharacterProps> = (props) => {
         <ellipse cx={0} cy={0} rx={hr.rx} ry={hr.ry} fill={skin} />
         <g clipPath={`url(#h${uid})`}>
           {/* sombreamento lateral + luz de topo */}
-          <ellipse cx={-hr.rx * 1.05} cy={10} rx={hr.rx * 0.55} ry={hr.ry * 1.3} fill={skinB} />
+          <ellipse cx={-hr.rx * 1.05} cy={10} rx={hr.rx * 0.55} ry={hr.ry * 1.3} fill={skinB} opacity={STYLE.shading} />
           <ellipse cx={20} cy={-56} rx={44} ry={20} fill={shade(skin, 1.12)} opacity={0.6} />
         </g>
         <ellipse cx={0} cy={0} rx={hr.rx} ry={hr.ry} fill="none" stroke={INK} strokeWidth={OUT} />
-        {!front && <path d="M-74,-4 Q-66,8 -72,20" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />}
+        {STYLE.ears && !front && <path d="M-74,-4 Q-66,8 -72,20" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />}
         {/* bochechas */}
         {ex.blush > 0.05 && (
           <g opacity={ex.blush * 0.55}>
@@ -399,7 +425,7 @@ export const Character: React.FC<CharacterProps> = (props) => {
         {brow(eyeXs[0], ex.browL, 0)}
         {brow(eyeXs[1], ex.browR, 1)}
         {/* nariz */}
-        {front ? (
+        {!STYLE.nose ? null : front ? (
           <path d="M-6,20 Q0,26 6,20" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
         ) : (
           <path d={`M${52 + fx * 0.4},6 Q${66 + fx * 0.4},20 ${50 + fx * 0.4},26`} fill={skin} stroke={INK} strokeWidth={4.5} strokeLinecap="round" />
@@ -429,6 +455,16 @@ export const Character: React.FC<CharacterProps> = (props) => {
             opacity={ex.sweat * clamp(1 - ((frame * 1.6) % 40) / 40)}
           />
         )}
+        {ex.tears > 0.05 && [0, 1].map((k) => {
+          const ex0 = eyeXs[k];
+          const t = ((frame * 2 + k * 17) % 60) / 60;
+          return (
+            <g key={`t${k}`} opacity={ex.tears}>
+              <path d={`M${ex0 - 6},${eyeY + 14} Q${ex0 - 12},${eyeY + 40} ${ex0 - 8},${eyeY + 70}`} fill="none" stroke="#7fd0ff" strokeWidth={7} strokeLinecap="round" />
+              <circle cx={ex0 - 8} cy={eyeY + 20 + t * 70} r={6} fill="#9fdcff" stroke={INK} strokeWidth={2} opacity={1 - t} />
+            </g>
+          );
+        })}
         {hairFront()}
         {def.accessories?.cap && (
           <g>
@@ -441,18 +477,29 @@ export const Character: React.FC<CharacterProps> = (props) => {
   };
 
   // braço erguido acima do ombro passa por trás da cabeça (não cobre o rosto)
-  const armBehindHead = pose.armF[0] > 125 && pose.armF[0] + pose.armF[1] > 120;
+  const armBehindHead = pose.armF[0] > 125 && Math.abs(pose.armF[1]) < 60;
   const leanT = `rotate(${pose.lean}, ${hip.x}, ${hip.y})`;
   const breathT = `translate(0, ${hip.y}) scale(1, ${1 + breath * 0.012}) translate(0, ${-hip.y})`;
   const headPivot = { x: neck.x, y: neck.y };
-  const headT = `rotate(${pose.headTilt}, ${headPivot.x}, ${headPivot.y}) translate(${headPivot.x + 6}, ${headPivot.y - 70 * HS + breath * 1.2}) scale(${HS})`;
-  const rootT = `translate(${x}, ${y + lift}) scale(${scale * facing}, ${scale}) translate(0, ${bodyDrop}) rotate(${pose.bodyRot}, 0, ${hip.y}) translate(0, ${hip.y}) scale(${1 / Math.sqrt(pose.squash)}, ${pose.squash}) translate(0, ${-hip.y})`;
+  const laughBob = ex.laugh * Math.sin(frame * 1.6) * 5;
+  const headT = `rotate(${pose.headTilt + laughBob}, ${headPivot.x}, ${headPivot.y}) translate(${headPivot.x + 6}, ${headPivot.y - 70 * HS + breath * 1.2}) scale(${HS})`;
+  const shx = shake ? noise(frame * 1.9, seed * 5) * 5 * shake : 0;
+  const rootT = `translate(${x + shx}, ${y + lift}) scale(${scale * facing}, ${scale}) translate(0, ${bodyDrop}) rotate(${pose.bodyRot}, 0, ${hip.y}) translate(0, ${hip.y}) scale(${1 / Math.sqrt(pose.squash)}, ${pose.squash}) translate(0, ${-hip.y})`;
 
   const shadowS = clamp(1 + lift / 400, 0.4, 1);
   return (
     <g opacity={opacity}>
       {shadow && (
         <ellipse cx={x} cy={y + 4} rx={78 * scale * b.width * shadowS} ry={14 * scale * shadowS} fill="#1a1020" opacity={0.18 * shadowS} />
+      )}
+      {walk && (walk.run ?? 0) > 0.5 && walk.amount > 0.3 && (
+        <g transform={`translate(${x},${y}) scale(${scale * facing},${scale})`} opacity={walk.amount * 0.8}>
+          {[0, 1, 2, 3].map((k) => {
+            const yy = -120 - k * 70 + ((frame * 7 + k * 23) % 20);
+            const len = 90 + ((k * 37 + frame * 3) % 60);
+            return <line key={k} x1={-90 - len} y1={yy} x2={-90} y2={yy} stroke={INK} strokeWidth={5} strokeLinecap="round" opacity={0.55} />;
+          })}
+        </g>
       )}
       <g transform={rootT}>
         <g transform={leanT}>

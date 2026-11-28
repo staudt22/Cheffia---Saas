@@ -155,11 +155,40 @@ def load_voices() -> dict:
     return json.loads((ROOT / "config" / "voices.json").read_text())
 
 
+def _synth_plain(t: str, cfg: dict, engine: str, prov: dict) -> np.ndarray:
+    y = {"kokoro": synth_kokoro, "elevenlabs": lambda a, b: synth_elevenlabs(a, b, prov), "openai": lambda a, b: synth_openai(a, b, prov),
+         "azure": lambda a, b: synth_azure(a, b, prov)}[engine](t, cfg)
+    return y
+
+
+def _synth_expressive(text: str, cfg: dict, raw_text: bool) -> np.ndarray:
+    """Kokoro + indicações [entre colchetes] → trechos com velocidade/tom/volume próprios, pausas e respirações."""
+    from expressive import parse, breath, STYLES
+    parts, k = [], 0
+    for ev in parse(text):
+        if ev[0] == "pause":
+            parts.append(np.zeros(int(ev[1] * SR), np.float32))
+        elif ev[0] == "breath":
+            parts.append(breath(ev[1], ev[2], k))
+        else:
+            _, chunk, style = ev
+            sp, st, g = STYLES.get(style, (1, 0, 0))
+            c2 = {**cfg, "speed": float(cfg.get("speed", 1.0)) * sp}
+            seg = synth_kokoro(chunk if raw_text else normalize_ptbr(chunk), c2)
+            seg = pitch_shift(seg, float(cfg.get("pitch", 0)) + st)
+            seg = trim_silence(seg) * (10 ** (g / 20))
+            if parts and parts[-1].size and np.any(parts[-1][-200:]):
+                parts.append(np.zeros(int(0.07 * SR), np.float32))  # respiro natural entre trechos
+            parts.append(seg.astype(np.float32))
+        k += 1
+    return np.concatenate(parts) if parts else np.zeros(1, np.float32)
+
+
 def synth(text: str, speaker: str, voices: dict | None = None, cache_dir: Path | None = None, raw_text: bool = False) -> np.ndarray:
+    from expressive import has_tags, strip_tags
     voices = voices or load_voices()
     cfg = voices["voices"].get(speaker) or voices["voices"][voices["default"]]
-    t = text if raw_text else normalize_ptbr(text)
-    key = hashlib.sha1(json.dumps([t, cfg], sort_keys=True).encode()).hexdigest()[:16]
+    key = hashlib.sha1(json.dumps([text, cfg, raw_text, "v2"], sort_keys=True).encode()).hexdigest()[:16]
     if cache_dir:
         cache_dir.mkdir(parents=True, exist_ok=True)
         hit = cache_dir / f"{key}.wav"
@@ -172,9 +201,16 @@ def synth(text: str, speaker: str, voices: dict | None = None, cache_dir: Path |
         print(f"  [tts] {engine} sem chave ({prov.get('env')}); usando Kokoro para '{speaker}'", file=sys.stderr)
         engine = "kokoro"
         cfg = {**cfg, "voice": cfg.get("fallback", "pm_alex")}
-    y = {"kokoro": synth_kokoro, "elevenlabs": lambda a, b: synth_elevenlabs(a, b, prov), "openai": lambda a, b: synth_openai(a, b, prov),
-         "azure": lambda a, b: synth_azure(a, b, prov)}[engine](t, cfg)
-    y = pitch_shift(y, float(cfg.get("pitch", 0)))
+    if engine == "kokoro" and has_tags(text):
+        y = _synth_expressive(text, cfg, raw_text)
+    else:
+        if engine == "elevenlabs" and "v3" in str(prov.get("model", "")):
+            t = text  # o eleven_v3 interpreta as tags [entre colchetes]
+        else:
+            t = strip_tags(text)
+        t = t if raw_text else normalize_ptbr(t)
+        y = _synth_plain(t, cfg, engine, prov)
+        y = pitch_shift(y, float(cfg.get("pitch", 0)))
     y = trim_silence(y)
     if cache_dir:
         sf.write(cache_dir / f"{key}.wav", y, SR)

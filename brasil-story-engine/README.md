@@ -1,7 +1,7 @@
 # Brasil Story Engine 🇧🇷🎬
 
 Engine de **vídeos narrativos animados 100% por código** (estilo "E se…?") para YouTube, em português brasileiro.
-Personagens com rig programado, cenários brasileiros vetoriais, câmera com parallax, narração por TTS (ou sua voz), efeitos sonoros e trilha **sintetizados**, storyboard automático, render determinístico em 1080p30.
+Identidade visual definida em `docs/GUIA_DE_ESTILO.md` (preset `minimal`). Personagens com rig programado, cenários brasileiros vetoriais, câmera com parallax, narração por TTS (ou sua voz), efeitos sonoros e trilha **sintetizados**, storyboard automático, render determinístico em 1080p30.
 
 > Mesmo código + mesmos arquivos = mesmo vídeo. Nenhuma IA é chamada durante o render.
 
@@ -47,6 +47,8 @@ Para usar sua voz, coloque em `episodes/<ep>/audio_in/`:
 | `narration.wav` (ou .mp3/.m4a) | um arquivo com a narração inteira → cortado por silêncio e distribuído pelas falas |
 | `l03.wav` | substitui só a fala `l03` (o resto continua TTS) |
 
+Narração expressiva: escreva indicações entre colchetes nas falas (`[reflexivo]`, `[pausa curta]`, `[respira fundo]`, `[animado]`…). A engine converte em interpretação real (ritmo, tom, volume, pausas, respirações) e exporta `narracao_expressiva.txt` para ElevenLabs/MiniMax.
+
 Vozes por personagem: `config/voices.json` (Kokoro local por padrão; ElevenLabs/OpenAI/Azure se houver chave em variável de ambiente).
 
 ## Estrutura
@@ -56,7 +58,7 @@ src/
   core/        anim.ts (easing, mola, ruído, piscar) · timeline.tsx (sincronia com a voz) · color.ts
   camera/      Camera.tsx (keyframes, zoom, shake, câmera na mão, parallax por camadas)
   characters/  Character.tsx (rig) · library.ts (poses, expressões, andar, pular) · cast.ts (elenco fixo)
-  scenes/      Quarto, Rua, Padaria, Cidade, Cozinha, Praia, Sala de aula, fundo gráfico
+  scenes/      Quarto, Rua, Padaria, Cidade, Cozinha, Praia, Sala de aula, Supermercado, Escritório, Banco, Parque, Aeroporto, Restaurante, fundo gráfico
   props/       celular, pão, dinheiro, cama, cadeira, carro, ônibus, etiqueta de preço…
   ui/          notificação, tela de banco, contador, carimbo, barras, balão, confete
   fx/          transições (whip, wipe, iris, flash, dip, zoom, fade)

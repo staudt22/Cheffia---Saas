@@ -1,0 +1,4 @@
+{
+  "_doc": "Preset visual ativo. 'minimal' = guia de estilo oficial (cabeça redonda clara, olhos pretos, membros finos, contorno preto). 'bairro' = estilo anterior (olhos com esclera, membros grossos).",
+  "preset": "minimal"
+}

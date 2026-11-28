@@ -13,7 +13,7 @@
  *   shotAt.detail(x, y)      detalhe      zoom 3.5
  */
 import React, { createContext, useContext } from "react";
-import { AbsoluteFill } from "remotion";
+import { AbsoluteFill, useVideoConfig } from "remotion";
 import { H, W, Key, track, noise, clamp } from "../core/anim";
 
 export type CamState = { x: number; y: number; zoom: number; rot: number };
@@ -89,13 +89,14 @@ export const Layer: React.FC<{ depth?: number; children: React.ReactNode; style?
   style,
 }) => {
   const cam = useCamera();
+  const { width: vw, height: vh } = useVideoConfig();
   const z = 1 + (cam.zoom - 1) * clamp(depth, 0, 3);
   const px = W / 2 + (cam.x - W / 2) * depth;
   const py = H / 2 + (cam.y - H / 2) * depth;
-  const transform = `translate(${W / 2}px, ${H / 2}px) rotate(${cam.rot * depth}deg) scale(${z}) translate(${-px}px, ${-py}px)`;
+  const transform = `translate(${vw / 2}px, ${vh / 2}px) rotate(${cam.rot * depth}deg) scale(${z}) translate(${-px}px, ${-py}px)`;
   return (
     <AbsoluteFill style={{ transform, transformOrigin: "0 0", ...style }}>
-      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ overflow: "visible", position: "absolute" }}>
+      <svg width={vw} height={vh} viewBox={`0 0 ${vw} ${vh}`} style={{ overflow: "visible", position: "absolute" }}>
         {children}
       </svg>
     </AbsoluteFill>
@@ -103,10 +104,13 @@ export const Layer: React.FC<{ depth?: number; children: React.ReactNode; style?
 };
 
 /** Camada fixa na tela (HUD, legendas, UI de celular em tela cheia). */
-export const ScreenLayer: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <AbsoluteFill>
-    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute" }}>
-      {children}
-    </svg>
-  </AbsoluteFill>
-);
+export const ScreenLayer: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const { width: vw, height: vh } = useVideoConfig();
+  return (
+    <AbsoluteFill>
+      <svg width={vw} height={vh} viewBox={`0 0 ${vw} ${vh}`} style={{ position: "absolute" }}>
+        {children}
+      </svg>
+    </AbsoluteFill>
+  );
+};

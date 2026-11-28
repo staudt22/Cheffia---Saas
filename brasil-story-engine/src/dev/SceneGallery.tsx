@@ -6,7 +6,7 @@ import { Character } from "../characters/Character";
 import { CAST } from "../characters/cast";
 import * as S from "../scenes";
 
-export const SCENE_NAMES = ["bedroom", "street", "streetEnd", "bakery", "city", "kitchen", "beach", "classroom"] as const;
+export const SCENE_NAMES = ["bedroom", "street", "streetEnd", "bakery", "city", "kitchen", "beach", "classroom", "supermarket", "office", "bank", "park", "airport", "restaurant"] as const;
 
 export const SceneGallery: React.FC<{ scene: (typeof SCENE_NAMES)[number] }> = ({ scene }) => {
   const f = useCurrentFrame();
@@ -26,6 +26,18 @@ export const SceneGallery: React.FC<{ scene: (typeof SCENE_NAMES)[number] }> = (
       return <Camera frame={f}><S.Kitchen frame={f} fridgeOpen={0.6}>{C(1100, S.KITCHEN_FLOOR + 40, "bia")}</S.Kitchen></Camera>;
     case "beach":
       return <Camera frame={f}><S.Beach frame={f}>{C(900, S.BEACH_SAND + 60, "theo")}</S.Beach></Camera>;
+    case "supermarket":
+      return <Camera frame={f}><S.Supermarket frame={f}>{C(800, S.MARKET_FLOOR + 80)}</S.Supermarket></Camera>;
+    case "office":
+      return <Camera frame={f}><S.Office frame={f}>{C(900, S.OFFICE_FLOOR + 40, "bia")}</S.Office></Camera>;
+    case "bank":
+      return <Camera frame={f}><S.Bank frame={f}>{C(1300, S.BANK_FLOOR + 40, "joao")}</S.Bank></Camera>;
+    case "park":
+      return <Camera frame={f}><S.Park frame={f}>{C(1100, S.PARK_GROUND + 20, "theo")}</S.Park></Camera>;
+    case "airport":
+      return <Camera frame={f}><S.Airport frame={f}>{C(700, S.AIRPORT_FLOOR + 40, "neide")}</S.Airport></Camera>;
+    case "restaurant":
+      return <Camera frame={f}><S.Restaurant frame={f} onTable={<S.PratoFeito />}>{C(1150, S.RESTAURANT_FLOOR + 50, "valdir")}</S.Restaurant></Camera>;
     case "classroom":
       return <Camera frame={f}><S.Classroom frame={f}>{C(1700, S.CLASSROOM_FLOOR, "rafa")}</S.Classroom></Camera>;
   }

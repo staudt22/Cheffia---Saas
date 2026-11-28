@@ -1,0 +1,1948 @@
+{
+ "id": "um-milhao-longo",
+ "title": "E se todo brasileiro ganhasse R$ 1 milhão amanhã?",
+ "format": "episodio-completo",
+ "language": "pt-BR",
+ "voiceDirection": {
+  "cena": "Estúdio de gravação de alto padrão produzindo um vídeo animado de curiosidades para o YouTube brasileiro.",
+  "contexto": "Voz masculina brasileira, quente, próxima e levemente grave. Conta a história como quem conversa com um amigo curioso: ritmo vivo, humor sutil nas ironias, suspense nas viradas e calma reflexiva nos momentos de explicação.",
+  "voices": {
+   "narrador": {
+    "voice": "pm_alex*0.65+pm_santa*0.35",
+    "speed": 1.0,
+    "pitch": -0.5
+   }
+  }
+ },
+ "defaults": {
+  "pause": 0.22,
+  "shotPadStart": 0.2,
+  "shotPadEnd": 0.4
+ },
+ "tail": 1.5,
+ "shots": [
+  {
+   "id": "s01",
+   "beat": "HOOK",
+   "scene": "bedroom",
+   "transition": "cut",
+   "ambience": "birds",
+   "music": "mystery",
+   "padStart": 1.0,
+   "lines": [
+    {
+     "id": "l001",
+     "speaker": "narrador",
+     "text": "Você acorda numa terça-feira qualquer com o celular vibrando sem parar."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "phone_buzz",
+     "at": 0.1,
+     "gain": 2
+    },
+    {
+     "name": "phone_buzz",
+     "at": "l001+1.3"
+    },
+    {
+     "name": "phone_buzz",
+     "at": "l001.end-0.6"
+    },
+    {
+     "name": "whoosh",
+     "at": "end-0.25",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "beat": "HOOK",
+   "scene": "phone-ui",
+   "transition": "whip",
+   "ambience": "room",
+   "lines": [
+    {
+     "id": "l002",
+     "speaker": "narrador",
+     "text": "Uma notificação do banco. [pausa curta] Pix recebido.",
+     "pauseAfter": 0.4
+    },
+    {
+     "id": "l003",
+     "speaker": "narrador",
+     "text": "[suavemente] Um milhão de reais."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "notification",
+     "at": "l002+1.0"
+    },
+    {
+     "name": "riser",
+     "at": "l003-1.4",
+     "gain": -6
+    },
+    {
+     "name": "kaching",
+     "at": "l003.end-0.2",
+     "gain": 2
+    },
+    {
+     "name": "sparkle",
+     "at": "l003.end-0.1",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "beat": "HOOK",
+   "scene": "bedroom-close",
+   "transition": "cut",
+   "ambience": "room",
+   "lines": [
+    {
+     "id": "l004",
+     "speaker": "narrador",
+     "text": "Você lê de novo. [pausa curta] Conta os zeros. [incrédulo] Seis zeros."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": "l004+1.2",
+     "gain": -4
+    },
+    {
+     "name": "tick",
+     "at": "l004+1.6",
+     "gain": -4
+    },
+    {
+     "name": "tick",
+     "at": "l004+2.0",
+     "gain": -4
+    },
+    {
+     "name": "pop",
+     "at": "l004.end-0.6"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "beat": "HOOK",
+   "scene": "bedroom",
+   "transition": "flash",
+   "music": "happy",
+   "lines": [
+    {
+     "id": "l005",
+     "speaker": "narrador",
+     "text": "[animado] E aí você faz o que qualquer pessoa faria: pula na cama feito criança."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "l005+2.2",
+     "gain": -2
+    },
+    {
+     "name": "boing",
+     "at": "l005+3.0",
+     "gain": -4
+    },
+    {
+     "name": "boing",
+     "at": "l005+3.8",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "beat": "PREMISSA",
+   "scene": "tv-news",
+   "transition": "whip",
+   "music": "curious",
+   "lines": [
+    {
+     "id": "l006",
+     "speaker": "reporter",
+     "text": "Plantão: o Banco Central confirma. Não é golpe, e não é erro do sistema."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 0.0,
+     "gain": -10
+    },
+    {
+     "name": "ding",
+     "at": 0.2,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "beat": "PREMISSA",
+   "scene": "city",
+   "transition": "whip",
+   "ambience": "city",
+   "lines": [
+    {
+     "id": "l007",
+     "speaker": "narrador",
+     "text": "Durante a madrugada, cada brasileiro, do recém-nascido ao bisavô, recebeu exatamente a mesma coisa.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l008",
+     "speaker": "narrador",
+     "text": "[enfático] Duzentos e treze milhões de Pix ao mesmo tempo."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "notification",
+     "at": "l007+0.3",
+     "gain": -6,
+     "pan": -0.5
+    },
+    {
+     "name": "notification",
+     "at": "l007+1.1",
+     "gain": -8,
+     "pan": 0.4
+    },
+    {
+     "name": "notification",
+     "at": "l007+1.8",
+     "gain": -8,
+     "pan": -0.2
+    },
+    {
+     "name": "notification",
+     "at": "l008",
+     "gain": -6,
+     "pan": 0.6
+    },
+    {
+     "name": "crowd",
+     "at": "l008",
+     "gain": -10,
+     "args": {
+      "d": 3.5,
+      "intensity": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "beat": "PREMISSA",
+   "scene": "graphic",
+   "transition": "zoom",
+   "lines": [
+    {
+     "id": "l009",
+     "speaker": "narrador",
+     "text": "As regras são simples. [pausa curta] O dinheiro é de verdade. Já está na conta. E ninguém precisa devolver."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l009+1.9"
+    },
+    {
+     "name": "pop",
+     "at": "l009+3.1"
+    },
+    {
+     "name": "pop",
+     "at": "l009+4.1"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "beat": "PREMISSA",
+   "scene": "graphic",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l010",
+     "speaker": "narrador",
+     "text": "E tem um detalhe que, por enquanto, ninguém percebeu: [pausa curta] [misterioso] os preços continuam os mesmos de ontem."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_down",
+     "at": "l010.end-1.5",
+     "gain": -6
+    },
+    {
+     "name": "impact",
+     "at": "l010.end-0.1",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "beat": "PRIMEIRA FASE",
+   "scene": "kitchen",
+   "transition": "wipe",
+   "ambience": "room",
+   "music": "happy",
+   "lines": [
+    {
+     "id": "l011",
+     "speaker": "narrador",
+     "text": "Na primeira hora, parece que você ganhou na loteria. [pausa curta] [irônico] Só que todo mundo ganhou junto."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "phone_buzz",
+     "at": "l011.end-0.2"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "beat": "PRIMEIRA FASE",
+   "scene": "kitchen-call",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l012",
+     "speaker": "bia",
+     "text": "[eufórico] Eu pedi demissão! Por áudio! De quatro minutos!"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.1
+    },
+    {
+     "name": "record_scratch",
+     "at": "l012.end-0.1",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "beat": "PRIMEIRA FASE",
+   "scene": "kitchen-phone",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l013",
+     "speaker": "narrador",
+     "text": "Você abre o aplicativo de compras e enche o carrinho. Televisão, videogame, [pausa curta] aquele sofá que você namorava há dois anos."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "l013+2.6"
+    },
+    {
+     "name": "coin",
+     "at": "l013+3.4",
+     "gain": -6
+    },
+    {
+     "name": "click",
+     "at": "l013+4.3"
+    },
+    {
+     "name": "coin",
+     "at": "l013+4.9",
+     "gain": -6
+    },
+    {
+     "name": "click",
+     "at": "l013+6.4"
+    },
+    {
+     "name": "coin",
+     "at": "l013+7.0",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "beat": "PRIMEIRA FASE",
+   "scene": "phone-ui",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l014",
+     "speaker": "narrador",
+     "text": "[irônico] Você, e mais cem milhões de pessoas. [pausa curta] O aplicativo cai.",
+     "pauseAfter": 0.4
+    },
+    {
+     "id": "l015",
+     "speaker": "narrador",
+     "text": "Quando volta, a previsão de entrega é de quarenta e sete dias."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "slide_down",
+     "at": "l014.end-0.6",
+     "gain": -4
+    },
+    {
+     "name": "pop",
+     "at": "l015+2.2"
+    }
+   ]
+  },
+  {
+   "id": "s12b",
+   "beat": "PRIMEIRA FASE",
+   "scene": "kitchen-phone",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l015b",
+     "speaker": "narrador",
+     "text": "Depois você faz uma coisa que nunca imaginou: [pausa curta] quita tudo. O cartão, o cheque especial, as parcelas da moto.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l015c",
+     "speaker": "narrador",
+     "text": "[aliviado] Em dez minutos, você não deve nada pra ninguém."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kaching",
+     "at": "l015b+3.4",
+     "gain": -8
+    },
+    {
+     "name": "kaching",
+     "at": "l015b+4.4",
+     "gain": -8
+    },
+    {
+     "name": "kaching",
+     "at": "l015b+5.6",
+     "gain": -8
+    },
+    {
+     "name": "sparkle",
+     "at": "l015c+1.0",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "beat": "PRIMEIRA FASE",
+   "scene": "street",
+   "transition": "wipe",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l016",
+     "speaker": "narrador",
+     "text": "Então você sai na rua pra contar pra alguém. [pausa curta] Mas a rua inteira já sabe.",
+     "pauseAfter": 0.25
+    },
+    {
+     "id": "l017",
+     "speaker": "neide",
+     "text": "[animado] Ô, meu filho! Já tô vendo passagem pra Paris!"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "gate",
+     "at": 0.0,
+     "gain": -3
+    },
+    {
+     "name": "footsteps",
+     "at": 0.9,
+     "gain": -8,
+     "args": {
+      "d": 2.4,
+      "rate": 2.2
+     }
+    },
+    {
+     "name": "pop",
+     "at": "l017",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "beat": "PRIMEIRA FASE",
+   "scene": "street-party",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l018",
+     "speaker": "narrador",
+     "text": "Tem gente soltando rojão às nove da manhã. O vizinho do cento e trinta e dois já encomendou uma lancha.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l019",
+     "speaker": "narrador",
+     "text": "[pausa curta] A cidade fica a quinhentos quilômetros do mar."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "l018+0.6",
+     "gain": -12
+    },
+    {
+     "name": "cheer",
+     "at": "l018+0.8",
+     "gain": -12
+    },
+    {
+     "name": "boom",
+     "at": "l018+1.6",
+     "gain": -14
+    },
+    {
+     "name": "record_scratch",
+     "at": "l019-0.2",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s14b",
+   "beat": "PRIMEIRA FASE",
+   "scene": "city-rich",
+   "transition": "whip",
+   "ambience": "city",
+   "lines": [
+    {
+     "id": "l019b",
+     "speaker": "narrador",
+     "text": "Enquanto isso, num condomínio de luxo do outro lado da cidade, quem já era milionário acorda com um problema estranho.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l019c",
+     "speaker": "narrador",
+     "text": "[irônico] Agora ele é exatamente tão rico quanto o porteiro."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l019c+0.6"
+    },
+    {
+     "name": "pop",
+     "at": "l019c+1.2"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "beat": "ESCALADA",
+   "scene": "busstop",
+   "transition": "whip",
+   "music": "curious",
+   "lines": [
+    {
+     "id": "l020",
+     "speaker": "narrador",
+     "text": "No ponto de ônibus, ninguém. Nem passageiro, nem ônibus.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l021",
+     "speaker": "narrador",
+     "text": "O motorista também ficou milionário. [irônico] Por que ele trabalharia hoje?"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "gain": -6
+    },
+    {
+     "name": "tick",
+     "at": 1.4,
+     "gain": -6
+    },
+    {
+     "name": "tick",
+     "at": 2.4,
+     "gain": -6
+    },
+    {
+     "name": "footsteps",
+     "at": "l021-0.2",
+     "gain": -10,
+     "args": {
+      "d": 3.0,
+      "rate": 1.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "beat": "ESCALADA",
+   "scene": "busstop-rafa",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l022",
+     "speaker": "rafa",
+     "text": "[alegre] Hoje não, parceiro. Hoje é praia!"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swish",
+     "at": "l022.end",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s16b",
+   "beat": "ESCALADA",
+   "scene": "street-traffic",
+   "transition": "wipe",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l022b",
+     "speaker": "narrador",
+     "text": "No terceiro dia, todo mundo resolve comprar carro. [pausa curta] As concessionárias esvaziam, e as ruas entopem.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l022c",
+     "speaker": "narrador",
+     "text": "[irônico] Ninguém tem onde estacionar. Mas pelo menos ninguém tem pressa: [pausa curta] ninguém está indo trabalhar."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "car_horn",
+     "at": "l022b+3.0",
+     "gain": -8,
+     "pan": -0.4
+    },
+    {
+     "name": "car_horn",
+     "at": "l022b+3.6",
+     "gain": -10,
+     "pan": 0.5
+    },
+    {
+     "name": "car_horn",
+     "at": "l022b+4.4",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "beat": "ESCALADA",
+   "scene": "city-empty",
+   "transition": "dip",
+   "ambience": "city",
+   "music": "tense",
+   "lines": [
+    {
+     "id": "l023",
+     "speaker": "narrador",
+     "text": "E ele não é o único. Na segunda-feira seguinte, metade da cidade não aparece pra trabalhar."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.1,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "beat": "ESCALADA",
+   "scene": "graphic-jobs",
+   "transition": "zoom",
+   "lines": [
+    {
+     "id": "l024",
+     "speaker": "narrador",
+     "text": "O lixeiro, a caixa do mercado, o entregador, o pedreiro. [pausa curta] Todo mundo tem um milhão.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l025",
+     "speaker": "narrador",
+     "text": "[reflexivo] E ninguém tem mais motivo pra acordar às cinco da manhã."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l024+0.2"
+    },
+    {
+     "name": "pop",
+     "at": "l024+1.0"
+    },
+    {
+     "name": "pop",
+     "at": "l024+2.0"
+    },
+    {
+     "name": "pop",
+     "at": "l024+2.9"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "beat": "ESCALADA",
+   "scene": "street-trash",
+   "transition": "wipe",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l026",
+     "speaker": "narrador",
+     "text": "Em poucos dias, o lixo começa a se acumular nas calçadas.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l027",
+     "speaker": "narrador",
+     "text": "E a sua entrega de quarenta e sete dias? [pausa curta] Cancelada. Não tem quem entregue."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l026+0.5",
+     "gain": -8
+    },
+    {
+     "name": "pop",
+     "at": "l026+1.2",
+     "gain": -8
+    },
+    {
+     "name": "pop",
+     "at": "l026+1.9",
+     "gain": -8
+    },
+    {
+     "name": "notification",
+     "at": "l027+1.5",
+     "gain": -4
+    },
+    {
+     "name": "slide_down",
+     "at": "l027+2.4",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s19b",
+   "beat": "ESCALADA",
+   "scene": "kitchen-call",
+   "transition": "whip",
+   "ambience": "room",
+   "lines": [
+    {
+     "id": "l027b",
+     "speaker": "narrador",
+     "text": "E a Bia, aquela do áudio de quatro minutos?",
+     "pauseAfter": 0.25
+    },
+    {
+     "id": "l027c",
+     "speaker": "bia",
+     "text": "[hesitante] Oi, chefe... [pausa curta] sobre aquele áudio de ontem...",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l027d",
+     "speaker": "narrador",
+     "text": "[irônico] Ela está tentando desfazer a demissão. [pausa curta] Só que a empresa também fechou: o dono ficou milionário."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "phone_buzz",
+     "at": 0.1,
+     "gain": -4
+    },
+    {
+     "name": "record_scratch",
+     "at": "l027d+2.2",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "supermarket",
+   "transition": "whip",
+   "ambience": "bakery",
+   "lines": [
+    {
+     "id": "l028",
+     "speaker": "narrador",
+     "text": "Enquanto isso, quem ainda abre as portas percebe uma coisa curiosa.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l029",
+     "speaker": "narrador",
+     "text": "Os mercados estão lotados. Todo mundo comprando em dobro, em triplo, [pausa curta] e as prateleiras esvaziam antes do almoço."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "crowd",
+     "at": 0.2,
+     "gain": -10,
+     "args": {
+      "d": 8.0,
+      "intensity": 0.7
+     }
+    },
+    {
+     "name": "pop",
+     "at": "l029+3.6",
+     "gain": -6
+    },
+    {
+     "name": "pop",
+     "at": "l029+4.2",
+     "gain": -6
+    },
+    {
+     "name": "pop",
+     "at": "l029+4.8",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "bakery",
+   "transition": "whip",
+   "ambience": "bakery",
+   "lines": [
+    {
+     "id": "l030",
+     "speaker": "narrador",
+     "text": "Na padaria, o Seu Valdir faz as contas.",
+     "pauseAfter": 0.2
+    },
+    {
+     "id": "l031",
+     "speaker": "valdir",
+     "text": "[pensativo] Se todo mundo quer pão e eu só tenho um forno... [pausa curta] o pão vai ter que subir, chefe."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "l030+1.0"
+    },
+    {
+     "name": "click",
+     "at": "l030+1.3"
+    },
+    {
+     "name": "click",
+     "at": "l030+1.6"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "bakery-board",
+   "transition": "cut",
+   "music": "tense",
+   "lines": [
+    {
+     "id": "l032",
+     "speaker": "narrador",
+     "text": "E sobe. [pausa curta] De oitenta centavos pra cinco reais. [pausa curta] De cinco pra cinquenta."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "slide_up",
+     "at": "l032+2.3",
+     "gain": -4
+    },
+    {
+     "name": "slide_up",
+     "at": "l032.end-0.6",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "bakery",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l033",
+     "speaker": "valdir",
+     "text": "O pão francês hoje tá novecentos reais, chefe."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "l033.end-0.4"
+    },
+    {
+     "name": "record_scratch",
+     "at": "l033.end-0.35",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "graphic",
+   "transition": "zoom",
+   "music": "curious",
+   "lines": [
+    {
+     "id": "l034",
+     "speaker": "narrador",
+     "text": "Porque, quando todo mundo tem um milhão, [pausa curta] [enfático] ninguém tem um milhão."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l034+0.3"
+    },
+    {
+     "name": "slide_down",
+     "at": "l034.end-0.8",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "graphic",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l035",
+     "speaker": "narrador",
+     "text": "Apareceram do nada mais de duzentos e treze trilhões de reais. [pausa curta] Quase dezessete vezes tudo o que o Brasil produziu no ano passado inteiro."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "l035",
+     "gain": -4
+    },
+    {
+     "name": "coin",
+     "at": "l035+0.5",
+     "gain": -6
+    },
+    {
+     "name": "pop",
+     "at": "l035+4.6",
+     "gain": -4
+    },
+    {
+     "name": "slide_up",
+     "at": "l035+5.2",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "graphic",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l036",
+     "speaker": "narrador",
+     "text": "Só que a quantidade de pão, de casa, de carro e de gente disposta a trabalhar [pausa curta] continua a mesma. [sério] Isso tem nome: inflação."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l036+1.0"
+    },
+    {
+     "name": "pop",
+     "at": "l036+1.6"
+    },
+    {
+     "name": "pop",
+     "at": "l036+2.2"
+    },
+    {
+     "name": "boom",
+     "at": "l036.end-0.7",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "graphic-seesaw",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l037",
+     "speaker": "narrador",
+     "text": "[calmo] Pensa numa gangorra. [pausa curta] De um lado, o dinheiro. Do outro, as coisas que dá pra comprar.",
+     "pauseAfter": 0.25
+    },
+    {
+     "id": "l038",
+     "speaker": "narrador",
+     "text": "Quando só um lado fica pesado, [pausa curta] o preço é que paga a diferença."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "coin",
+     "at": "l037+2.6",
+     "gain": -4
+    },
+    {
+     "name": "impact",
+     "at": "l038+0.9",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s27b",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "graphic-winners",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l038b",
+     "speaker": "narrador",
+     "text": "E a inflação não pesa igual pra todo mundo.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l038c",
+     "speaker": "narrador",
+     "text": "Quem devia dinheiro sai ganhando: a dívida fica do mesmo tamanho, e o dinheiro fica fácil.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l038d",
+     "speaker": "narrador",
+     "text": "[sério] Quem tinha guardado, perde: a poupança de uma vida inteira vale cada vez menos."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "coin",
+     "at": "l038c+0.5",
+     "gain": -6
+    },
+    {
+     "name": "slide_up",
+     "at": "l038c+2.5",
+     "gain": -8
+    },
+    {
+     "name": "slide_down",
+     "at": "l038d+1.8",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s27c",
+   "beat": "CONSEQUÊNCIAS",
+   "scene": "graphic-world",
+   "transition": "zoom",
+   "lines": [
+    {
+     "id": "l038e",
+     "speaker": "narrador",
+     "text": "E lá fora, ninguém ganhou um milhão. [pausa curta] Pro resto do mundo, o real passa a valer cada vez menos.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l038f",
+     "speaker": "narrador",
+     "text": "Tudo o que é importado, [pausa curta] celular, remédio, peça de carro, [pausa curta] dispara junto."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.1,
+     "gain": -8
+    },
+    {
+     "name": "slide_up",
+     "at": "l038f+1.0",
+     "gain": -6
+    },
+    {
+     "name": "slide_up",
+     "at": "l038f+2.0",
+     "gain": -6
+    },
+    {
+     "name": "slide_up",
+     "at": "l038f+3.0",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "kitchen",
+   "transition": "dip",
+   "ambience": "room",
+   "music": "sad",
+   "lines": [
+    {
+     "id": "l039",
+     "speaker": "narrador",
+     "text": "Uma semana depois, chega o boleto do aluguel."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "door",
+     "at": 0.3,
+     "gain": -6
+    },
+    {
+     "name": "notification",
+     "at": "l039.end-0.6",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "phone-ui",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l040",
+     "speaker": "narrador",
+     "text": "[chocado] Trezentos mil reais."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "l040",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "kitchen",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l041",
+     "speaker": "narrador",
+     "text": "[reflexivo] E é aí que a ficha cai. [pausa curta] O seu milhão ainda está lá, intacto.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l042",
+     "speaker": "narrador",
+     "text": "Mas compra o que vinte mil compravam na semana passada."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s31",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "street",
+   "transition": "wipe",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l043",
+     "speaker": "narrador",
+     "text": "O Seu João, o bisavô da esquina, já viu esse filme.",
+     "pauseAfter": 0.2
+    },
+    {
+     "id": "l044",
+     "speaker": "joao",
+     "text": "[nostálgico] Meu filho, eu vivi os anos oitenta. A gente corria pro mercado no dia do pagamento, [pausa curta] antes da maquininha passar."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s32",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "supermarket-sepia",
+   "transition": "dip",
+   "ambience": "bakery",
+   "music": "mystery",
+   "lines": [
+    {
+     "id": "l045",
+     "speaker": "narrador",
+     "text": "[nostálgico] Ele está falando da maquininha de remarcar preço. [pausa curta] No auge da hiperinflação brasileira, os preços eram trocados no supermercado mais de uma vez por dia."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "l045+3.4"
+    },
+    {
+     "name": "click",
+     "at": "l045+3.7"
+    },
+    {
+     "name": "click",
+     "at": "l045+6.0"
+    },
+    {
+     "name": "click",
+     "at": "l045+6.3"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "graphic-1993",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l046",
+     "speaker": "narrador",
+     "text": "Em mil novecentos e noventa e três, a inflação do ano passou de dois mil e quatrocentos por cento."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": "l046+0.5",
+     "gain": -8
+    },
+    {
+     "name": "impact",
+     "at": "l046.end-0.3",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "supermarket",
+   "transition": "dip",
+   "ambience": "bakery",
+   "music": "tense",
+   "lines": [
+    {
+     "id": "l047",
+     "speaker": "narrador",
+     "text": "E agora o filme se repete, [pausa curta] só que mais rápido. [apressado] Assim que o dinheiro cai na conta, todo mundo corre pra gastar antes que ele perca o valor."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "footsteps",
+     "at": "l047+2.0",
+     "gain": -8,
+     "args": {
+      "d": 3.5,
+      "rate": 3.2
+     }
+    },
+    {
+     "name": "crowd",
+     "at": "l047+2.0",
+     "gain": -10,
+     "args": {
+      "d": 4.0,
+      "intensity": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "street-barter",
+   "transition": "whip",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l048",
+     "speaker": "narrador",
+     "text": "Algumas pessoas desistem do dinheiro de vez.",
+     "pauseAfter": 0.2
+    },
+    {
+     "id": "l049",
+     "speaker": "neide",
+     "text": "Troco uma dúzia de ovos por uma faxina! [pausa curta] Quem quer?"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l049"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "street-theo",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l050",
+     "speaker": "narrador",
+     "text": "O Théo, de nove anos, troca o videogame novo por três pacotes de biscoito.",
+     "pauseAfter": 0.25
+    },
+    {
+     "id": "l051",
+     "speaker": "narrador",
+     "text": "[irônico] E acha que fez um ótimo negócio. [pausa] E fez."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swish",
+     "at": "l050+2.5",
+     "gain": -6
+    },
+    {
+     "name": "sparkle",
+     "at": "l051.end-0.3",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s36b",
+   "beat": "PROBLEMA CENTRAL",
+   "scene": "bakery-closed",
+   "transition": "dip",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l051b",
+     "speaker": "narrador",
+     "text": "Na padaria, a farinha acaba. [pausa curta] O moinho não tem funcionário. O caminhão não tem motorista.",
+     "pauseAfter": 0.25
+    },
+    {
+     "id": "l051c",
+     "speaker": "valdir",
+     "text": "[cansado] Fechado, chefe. Sem farinha, sem pão."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "door",
+     "at": "l051c-0.4",
+     "gain": -6
+    },
+    {
+     "name": "impact",
+     "at": "l051c.end-0.2",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "beat": "CLÍMAX",
+   "scene": "supermarket-remark",
+   "transition": "whip",
+   "ambience": "bakery",
+   "music": "chaos",
+   "lines": [
+    {
+     "id": "l052",
+     "speaker": "narrador",
+     "text": "No mercado, o funcionário passa com a maquininha de etiqueta. [pausa curta] De hora em hora."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "l052+1.8"
+    },
+    {
+     "name": "click",
+     "at": "l052+2.1"
+    },
+    {
+     "name": "click",
+     "at": "l052+2.4"
+    },
+    {
+     "name": "click",
+     "at": "l052.end-0.4"
+    },
+    {
+     "name": "click",
+     "at": "l052.end-0.1"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "beat": "CLÍMAX",
+   "scene": "phone-ui",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l053",
+     "speaker": "narrador",
+     "text": "Três semanas depois do Pix, o seu milhão inteiro paga uma compra de mês no mercado. [pausa] [enfático] Uma."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kaching",
+     "at": "l053+3.2",
+     "gain": -4
+    },
+    {
+     "name": "slide_down",
+     "at": "l053+4.0",
+     "gain": -4
+    },
+    {
+     "name": "impact",
+     "at": "l053.end-0.3",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "beat": "CLÍMAX",
+   "scene": "tv-news",
+   "transition": "whip",
+   "lines": [
+    {
+     "id": "l054",
+     "speaker": "reporter",
+     "text": "[tenso] Plantão: o governo anuncia medidas de emergência para conter a disparada dos preços."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 0.0,
+     "gain": -10
+    },
+    {
+     "name": "ding",
+     "at": 0.2,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "beat": "CLÍMAX",
+   "scene": "city-night",
+   "transition": "dip",
+   "ambience": "city",
+   "lines": [
+    {
+     "id": "l055",
+     "speaker": "narrador",
+     "text": "[tenso] O país inteiro fica em suspenso. [pausa curta] Ninguém sabe quanto vai custar o almoço de amanhã."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "car_horn",
+     "at": "l055+1.0",
+     "gain": -12,
+     "pan": -0.6
+    },
+    {
+     "name": "car_horn",
+     "at": "l055+2.4",
+     "gain": -14,
+     "pan": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s40b",
+   "beat": "CLÍMAX",
+   "scene": "street-queue",
+   "transition": "wipe",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l055b",
+     "speaker": "narrador",
+     "text": "[tenso] Começam as filas. Fila pro gás, fila pro arroz, fila pra qualquer coisa que ainda tenha na prateleira.",
+     "pauseAfter": 0.35
+    },
+    {
+     "id": "l055c",
+     "speaker": "narrador",
+     "text": "[reflexivo] Você tem um milhão de reais, [pausa curta] e passa duas horas numa fila por um pacote de feijão."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "crowd",
+     "at": 0.1,
+     "gain": -12,
+     "args": {
+      "d": 9.0,
+      "intensity": 0.6
+     }
+    },
+    {
+     "name": "tick",
+     "at": "l055c+1.0",
+     "gain": -6
+    },
+    {
+     "name": "tick",
+     "at": "l055c+2.0",
+     "gain": -6
+    },
+    {
+     "name": "tick",
+     "at": "l055c+3.0",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "beat": "CONCLUSÃO",
+   "scene": "graphic-history",
+   "transition": "zoom",
+   "music": "curious",
+   "lines": [
+    {
+     "id": "l056",
+     "speaker": "narrador",
+     "text": "[calmo] Mas o Brasil já passou por algo parecido. [pausa curta] Entre mil novecentos e oitenta e seis e mil novecentos e noventa e quatro, o país trocou de moeda cinco vezes."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l056+4.2"
+    },
+    {
+     "name": "pop",
+     "at": "l056+4.9"
+    },
+    {
+     "name": "pop",
+     "at": "l056+5.6"
+    },
+    {
+     "name": "pop",
+     "at": "l056+6.3"
+    },
+    {
+     "name": "pop",
+     "at": "l056+7.0"
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "beat": "CONCLUSÃO",
+   "scene": "graphic-real",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l057",
+     "speaker": "narrador",
+     "text": "A saída, naquela época, foi o Plano Real. [pausa curta] Dois mil setecentos e cinquenta cruzeiros reais viraram um real.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l058",
+     "speaker": "narrador",
+     "text": "[aliviado] E os preços finalmente pararam de correr."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "l057+2.5",
+     "gain": -6
+    },
+    {
+     "name": "sparkle",
+     "at": "l057.end-0.4",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "beat": "CONCLUSÃO",
+   "scene": "graphic-newcoin",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l059",
+     "speaker": "narrador",
+     "text": "Na nossa história, o governo faz algo parecido. Uma moeda nova, com menos zeros, [pausa curta] e uma regra rígida: nada de dinheiro surgindo do nada."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "l059+3.0"
+    },
+    {
+     "name": "impact",
+     "at": "l059.end-1.0",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "beat": "CONCLUSÃO",
+   "scene": "phone-ui",
+   "transition": "cut",
+   "lines": [
+    {
+     "id": "l060",
+     "speaker": "narrador",
+     "text": "O seu milhão vira mil reais novos. [pausa curta] Mais ou menos o que ele vale de verdade."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "slide_down",
+     "at": "l060+0.6",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "beat": "CONCLUSÃO",
+   "scene": "busstop-bus",
+   "transition": "wipe",
+   "ambience": "street",
+   "music": "happy",
+   "lines": [
+    {
+     "id": "l061",
+     "speaker": "narrador",
+     "text": "Aos poucos, a vida volta ao normal. O motorista volta pro ônibus.",
+     "pauseAfter": 0.2
+    },
+    {
+     "id": "l062",
+     "speaker": "rafa",
+     "text": "[sorrindo] Bom dia! A praia era boa, mas não pagava o aluguel."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bus_brake",
+     "at": "l061+1.6",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "beat": "CONCLUSÃO",
+   "scene": "bakery",
+   "transition": "whip",
+   "ambience": "bakery",
+   "lines": [
+    {
+     "id": "l063",
+     "speaker": "narrador",
+     "text": "O Seu Valdir volta a vender pão por oitenta centavos. [pausa curta] Novos.",
+     "pauseAfter": 0.2
+    },
+    {
+     "id": "l064",
+     "speaker": "valdir",
+     "text": "[alegre] Bom dia, chefe! Pão quentinho!"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kaching",
+     "at": "l064.end-0.2",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s46b",
+   "beat": "CONCLUSÃO",
+   "scene": "street-normal",
+   "transition": "wipe",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l064b",
+     "speaker": "narrador",
+     "text": "O lixeiro volta. A caixa do mercado volta. A Bia arruma um emprego novo.",
+     "pauseAfter": 0.3
+    },
+    {
+     "id": "l064c",
+     "speaker": "narrador",
+     "text": "[sorrindo] E promete nunca mais mandar áudio de quatro minutos."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "footsteps",
+     "at": 0.3,
+     "gain": -10,
+     "args": {
+      "d": 3.0,
+      "rate": 2.0
+     }
+    },
+    {
+     "name": "pop",
+     "at": "l064c.end-0.3",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "beat": "CONCLUSÃO",
+   "scene": "street-sunset",
+   "transition": "dip",
+   "ambience": "street",
+   "music": "sad",
+   "lines": [
+    {
+     "id": "l065",
+     "speaker": "narrador",
+     "text": "[reflexivo] E você aprende uma coisa que nenhuma notificação de banco ensina:",
+     "pauseAfter": 0.35
+    },
+    {
+     "id": "l066",
+     "speaker": "narrador",
+     "text": "[suavemente] dinheiro só vale alguma coisa porque existe trabalho, pão, [pausa curta] e gente do outro lado do balcão."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s48",
+   "beat": "ÚLTIMA SURPRESA",
+   "scene": "bedroom",
+   "transition": "dip",
+   "ambience": "birds",
+   "music": "mystery",
+   "padStart": 0.6,
+   "lines": [
+    {
+     "id": "l067",
+     "speaker": "narrador",
+     "text": "Um mês depois, numa terça-feira qualquer, [pausa curta] você acorda com o celular vibrando."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "phone_buzz",
+     "at": "l067+3.0",
+     "gain": 2
+    },
+    {
+     "name": "phone_buzz",
+     "at": "l067.end-0.2"
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "beat": "ÚLTIMA SURPRESA",
+   "scene": "phone-ui",
+   "transition": "whip",
+   "lines": [
+    {
+     "id": "l068",
+     "speaker": "narrador",
+     "text": "[misterioso] Pix recebido. [pausa] Um milhão de reais."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "notification",
+     "at": "l068+0.3"
+    },
+    {
+     "name": "riser",
+     "at": "l068+0.5",
+     "gain": -6
+    },
+    {
+     "name": "impact",
+     "at": "l068.end",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "beat": "ÚLTIMA SURPRESA",
+   "scene": "street-morning-buzz",
+   "transition": "cut",
+   "ambience": "street",
+   "lines": [
+    {
+     "id": "l069",
+     "speaker": "narrador",
+     "text": "E pela janela, [pausa curta] você escuta duzentos e treze milhões de celulares vibrando ao mesmo tempo."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "phone_buzz",
+     "at": "l069+1.4",
+     "gain": -4,
+     "pan": -0.6
+    },
+    {
+     "name": "phone_buzz",
+     "at": "l069+1.8",
+     "gain": -4,
+     "pan": 0.6
+    },
+    {
+     "name": "phone_buzz",
+     "at": "l069+2.2",
+     "gain": -2
+    },
+    {
+     "name": "phone_buzz",
+     "at": "l069+2.6",
+     "gain": -2,
+     "pan": -0.3
+    },
+    {
+     "name": "phone_buzz",
+     "at": "l069+3.0",
+     "gain": 0,
+     "pan": 0.3
+    },
+    {
+     "name": "crowd",
+     "at": "l069+2.0",
+     "gain": -8,
+     "args": {
+      "d": 4.0,
+      "intensity": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "beat": "ÚLTIMA SURPRESA",
+   "scene": "bedroom-close",
+   "transition": "cut",
+   "music": "outro",
+   "padEnd": 2.2,
+   "lines": [
+    {
+     "id": "l070",
+     "speaker": "voce",
+     "text": "[sussurrando] De novo não..."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "slide_down",
+     "at": "l070.end+0.2",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

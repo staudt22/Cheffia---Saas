@@ -1,10 +1,15 @@
-# Bíblia de estilo — "Bairro"
+# Bíblia de estilo
 
-## Identidade visual (original)
+> **A base visual é `docs/GUIA_DE_ESTILO.md`** (guia oficial do usuário). O preset `minimal` em `config/style.json` implementa esse guia. O preset `bairro` (olhos com esclera, membros grossos) fica disponível como alternativa.
 
-- **Traço**: contorno ameixa-escuro `#2b2233` (nunca preto puro), 5 px nos personagens, 4–6 px nos objetos. Cantos arredondados, juntas redondas.
-- **Proporção**: cabeça grande (~40% da altura), corpo simples, membros como "tubos" de 2 segmentos, mãos redondas, tênis arredondados.
-- **Rosto**: olhos brancos grandes com pupila e brilho; sobrancelhas grossas fazem a maior parte da atuação; boca desenhada por parâmetros (largura, abertura, curva, dentes, língua). 3/4 por padrão, de frente para momentos "olhando pra câmera".
+## Identidade visual (preset "minimal")
+
+- **Traço**: contorno preto `#151515`; personagens 6 px (grosso), objetos ~4,5 px (médio), fundos 3 px (fino). Juntas e pontas arredondadas.
+- **Proporção**: cabeça grande e redonda (bem maior que o corpo), tronco simples, **braços e pernas finos**, mãos pequenas e redondas, pés pequenos e visíveis.
+- **Protagonista**: cabeça redonda **branca-creme**, olhos pretos expressivos com brilho, sobrancelhas simples, boca pequena que muda com a emoção, cabelo cacheado escuro, camiseta laranja, calça azul-marinho, tênis brancos. Nunca muda entre cenas.
+- **Coadjuvantes**: mesma linguagem visual; variam tom de pele, cabelo, roupas, acessórios e proporções (levemente).
+- **Rosto**: olhos pretos ovais (tamanho, pálpebra e assimetria animáveis); sem nariz e sem orelha; sobrancelhas finas fazem a atuação. Expressões exageradas e legíveis no celular.
+- **Movimento**: respiração, piscar, micro-balanço sempre; antecipação → ação → continuidade → assentamento (poseTrack usa easing com overshoot); corrida com linhas de velocidade; reações exageradas (pular pra trás, mãos na cabeça, tremer, cair).
 - **Volume**: cada peça tem um lado de sombra (lado de trás mais escuro), luz de topo na cabeça, sombra de contato no chão. Membros de trás 15% mais escuros.
 - **Paleta**: quente e levemente dessaturada (`src/core/color.ts → PAL`). Laranja-queimado do protagonista, verde-água, mostarda, lilás. Dinheiro = verde próprio (não reproduz cédulas reais).
 - **Cenários**: vetoriais em camadas com parallax; detalhes brasileiros reais e cotidianos (caixa d'água azul, telha colonial, muro com portão basculante, fiação embolada, azulejo de padaria, filtro de barro, ventilador). Sem caricatura (nada de bandeira/carnaval/futebol gratuito).

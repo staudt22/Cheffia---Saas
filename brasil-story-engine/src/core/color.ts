@@ -1,4 +1,5 @@
 /** Utilidades de cor para sombras/iluminação simulada. */
+import { STYLE } from "./style";
 const toRgb = (hex: string) => {
   const h = hex.replace("#", "");
   const n = parseInt(h.length === 3 ? h.split("").map((c) => c + c).join("") : h, 16);
@@ -24,7 +25,7 @@ export const mix = (a: string, b: string, t: number) => {
 
 /** Paleta base do estilo "Bairro" — cores quentes, levemente dessaturadas, contorno ameixa. */
 export const PAL = {
-  ink: "#2b2233", // contorno de tudo (nunca preto puro)
+  ink: STYLE.ink, // contorno de tudo (definido pelo preset de estilo)
   inkSoft: "#4a3f55",
   white: "#fffaf2",
   sky: "#8fd3f4",

@@ -11,11 +11,11 @@ export const CAST = {
   voce: {
     id: "voce",
     name: "Você (Davi)",
-    bio: "Protagonista padrão das histórias em 2ª pessoa. 20 e poucos anos, cabelo cacheado, camiseta laranja, jeans.",
-    skin: "#c98b5e",
+    bio: "Protagonista padrão das histórias em 2ª pessoa. Cabeça redonda branca-creme (guia de estilo), cabelo cacheado escuro, camiseta laranja, calça azul-marinho, tênis brancos.",
+    skin: "#fbf4e8",
     hair: { style: "curly", color: "#2e2026" },
     shirt: { style: "tee", color: "#ff8a3d" },
-    pants: { style: "jeans", color: "#3d5a8a" },
+    pants: { style: "jeans", color: "#26304f" },
     shoes: "#f4f1ea",
     voice: "narrador",
   },
@@ -87,6 +87,19 @@ export const CAST = {
     accessories: { mustache: true, glasses: "#4a3f55" },
     build: { height: 0.86, width: 1.0, head: 0.98 },
     voice: "valdir",
+  },
+  /** Apresentadora do telejornal fictício "Jornal do Bairro". */
+  lu: {
+    id: "lu",
+    name: "Luana",
+    bio: "Apresentadora do Jornal do Bairro: cabelo longo escuro, blazer vermelho, brincos dourados.",
+    skin: "#b07a52",
+    hair: { style: "long", color: "#3a2418" },
+    shirt: { style: "jacket", color: "#c4452f" },
+    pants: { style: "jeans", color: "#2f3550" },
+    shoes: "#2b2233",
+    accessories: { earrings: "#ffc83d" },
+    voice: "reporter",
   },
   /** Figurante genérico (motorista, gerente, apresentador, etc.). */
   rafa: {

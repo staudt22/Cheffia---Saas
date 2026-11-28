@@ -16,7 +16,7 @@ E = root / "episodes" / ep
 tl = json.loads((E / "generated/timeline.json").read_text())
 issues, notes = [], []
 
-shots_src = (E / "shots.tsx").read_text()
+shots_src = "\n".join(p.read_text() for p in E.glob("shots*.tsx"))
 for s in tl["shots"]:
     d = s["end"] - s["start"]
     lines = [l for l in tl["lines"] if l["shot"] == s["id"]]

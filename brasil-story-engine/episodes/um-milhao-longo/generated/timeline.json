@@ -1,0 +1,1886 @@
+{
+ "episode": "um-milhao-longo",
+ "fps": 30,
+ "duration": 480.233,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 5.6,
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "start": 5.6,
+   "end": 11.4667,
+   "transition": "whip"
+  },
+  {
+   "id": "s03",
+   "start": 11.4667,
+   "end": 15.9667,
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "start": 15.9667,
+   "end": 20.5667,
+   "transition": "flash"
+  },
+  {
+   "id": "s05",
+   "start": 20.5667,
+   "end": 25.0333,
+   "transition": "whip"
+  },
+  {
+   "id": "s06",
+   "start": 25.0333,
+   "end": 35.0333,
+   "transition": "whip"
+  },
+  {
+   "id": "s07",
+   "start": 35.0333,
+   "end": 41.9667,
+   "transition": "zoom"
+  },
+  {
+   "id": "s08",
+   "start": 41.9667,
+   "end": 48.6667,
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "start": 48.6667,
+   "end": 54.9,
+   "transition": "wipe"
+  },
+  {
+   "id": "s10",
+   "start": 54.9,
+   "end": 57.9333,
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "start": 57.9333,
+   "end": 66.1333,
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "start": 66.1333,
+   "end": 75.2333,
+   "transition": "cut"
+  },
+  {
+   "id": "s12b",
+   "start": 75.2333,
+   "end": 86.0,
+   "transition": "cut"
+  },
+  {
+   "id": "s13",
+   "start": 86.0,
+   "end": 95.4,
+   "transition": "wipe"
+  },
+  {
+   "id": "s14",
+   "start": 95.4,
+   "end": 105.3667,
+   "transition": "cut"
+  },
+  {
+   "id": "s14b",
+   "start": 105.3667,
+   "end": 115.9667,
+   "transition": "whip"
+  },
+  {
+   "id": "s15",
+   "start": 115.9667,
+   "end": 124.7333,
+   "transition": "whip"
+  },
+  {
+   "id": "s16",
+   "start": 124.7333,
+   "end": 127.3333,
+   "transition": "cut"
+  },
+  {
+   "id": "s16b",
+   "start": 127.3333,
+   "end": 141.3,
+   "transition": "wipe"
+  },
+  {
+   "id": "s17",
+   "start": 141.3,
+   "end": 147.6,
+   "transition": "dip"
+  },
+  {
+   "id": "s18",
+   "start": 147.6,
+   "end": 157.5333,
+   "transition": "zoom"
+  },
+  {
+   "id": "s19",
+   "start": 157.5333,
+   "end": 167.3333,
+   "transition": "wipe"
+  },
+  {
+   "id": "s19b",
+   "start": 167.3333,
+   "end": 180.7667,
+   "transition": "whip"
+  },
+  {
+   "id": "s20",
+   "start": 180.7667,
+   "end": 192.9333,
+   "transition": "whip"
+  },
+  {
+   "id": "s21",
+   "start": 192.9333,
+   "end": 201.8,
+   "transition": "whip"
+  },
+  {
+   "id": "s22",
+   "start": 201.8,
+   "end": 207.9,
+   "transition": "cut"
+  },
+  {
+   "id": "s23",
+   "start": 207.9,
+   "end": 211.3667,
+   "transition": "cut"
+  },
+  {
+   "id": "s24",
+   "start": 211.3667,
+   "end": 216.2333,
+   "transition": "zoom"
+  },
+  {
+   "id": "s25",
+   "start": 216.2333,
+   "end": 225.5667,
+   "transition": "cut"
+  },
+  {
+   "id": "s26",
+   "start": 225.5667,
+   "end": 234.2,
+   "transition": "cut"
+  },
+  {
+   "id": "s27",
+   "start": 234.2,
+   "end": 245.0333,
+   "transition": "cut"
+  },
+  {
+   "id": "s27b",
+   "start": 245.0333,
+   "end": 259.4,
+   "transition": "cut"
+  },
+  {
+   "id": "s27c",
+   "start": 259.4,
+   "end": 271.9667,
+   "transition": "zoom"
+  },
+  {
+   "id": "s28",
+   "start": 271.9667,
+   "end": 275.1333,
+   "transition": "dip"
+  },
+  {
+   "id": "s29",
+   "start": 275.1333,
+   "end": 277.4333,
+   "transition": "cut"
+  },
+  {
+   "id": "s30",
+   "start": 277.4333,
+   "end": 285.9,
+   "transition": "cut"
+  },
+  {
+   "id": "s31",
+   "start": 285.9,
+   "end": 299.4667,
+   "transition": "wipe"
+  },
+  {
+   "id": "s32",
+   "start": 299.4667,
+   "end": 310.6,
+   "transition": "dip"
+  },
+  {
+   "id": "s33",
+   "start": 310.6,
+   "end": 316.8333,
+   "transition": "cut"
+  },
+  {
+   "id": "s34",
+   "start": 316.8333,
+   "end": 325.6,
+   "transition": "dip"
+  },
+  {
+   "id": "s35",
+   "start": 325.6,
+   "end": 332.8333,
+   "transition": "whip"
+  },
+  {
+   "id": "s36",
+   "start": 332.8333,
+   "end": 341.7,
+   "transition": "cut"
+  },
+  {
+   "id": "s36b",
+   "start": 341.7,
+   "end": 351.1667,
+   "transition": "dip"
+  },
+  {
+   "id": "s37",
+   "start": 351.1667,
+   "end": 356.6667,
+   "transition": "whip"
+  },
+  {
+   "id": "s38",
+   "start": 356.6667,
+   "end": 363.3667,
+   "transition": "cut"
+  },
+  {
+   "id": "s39",
+   "start": 363.3667,
+   "end": 368.6,
+   "transition": "whip"
+  },
+  {
+   "id": "s40",
+   "start": 368.6,
+   "end": 374.8333,
+   "transition": "dip"
+  },
+  {
+   "id": "s40b",
+   "start": 374.8333,
+   "end": 387.5667,
+   "transition": "wipe"
+  },
+  {
+   "id": "s41",
+   "start": 387.5667,
+   "end": 397.9667,
+   "transition": "zoom"
+  },
+  {
+   "id": "s42",
+   "start": 397.9667,
+   "end": 408.4333,
+   "transition": "cut"
+  },
+  {
+   "id": "s43",
+   "start": 408.4333,
+   "end": 417.7333,
+   "transition": "cut"
+  },
+  {
+   "id": "s44",
+   "start": 417.7333,
+   "end": 423.4333,
+   "transition": "cut"
+  },
+  {
+   "id": "s45",
+   "start": 423.4333,
+   "end": 431.0667,
+   "transition": "wipe"
+  },
+  {
+   "id": "s46",
+   "start": 431.0667,
+   "end": 438.3,
+   "transition": "whip"
+  },
+  {
+   "id": "s46b",
+   "start": 438.3,
+   "end": 446.7333,
+   "transition": "wipe"
+  },
+  {
+   "id": "s47",
+   "start": 446.7333,
+   "end": 458.1,
+   "transition": "dip"
+  },
+  {
+   "id": "s48",
+   "start": 458.1,
+   "end": 464.3333,
+   "transition": "dip"
+  },
+  {
+   "id": "s49",
+   "start": 464.3333,
+   "end": 468.3667,
+   "transition": "whip"
+  },
+  {
+   "id": "s50",
+   "start": 468.3667,
+   "end": 475.1667,
+   "transition": "cut"
+  },
+  {
+   "id": "s51",
+   "start": 475.1667,
+   "end": 478.7333,
+   "transition": "cut"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l001",
+   "shot": "s01",
+   "speaker": "narrador",
+   "text": "Você acorda numa terça-feira qualquer com o celular vibrando sem parar.",
+   "start": 1.0,
+   "end": 5.206
+  },
+  {
+   "id": "l002",
+   "shot": "s02",
+   "speaker": "narrador",
+   "text": "Uma notificação do banco. Pix recebido.",
+   "start": 5.8,
+   "end": 9.069
+  },
+  {
+   "id": "l003",
+   "shot": "s02",
+   "speaker": "narrador",
+   "text": "Um milhão de reais.",
+   "start": 9.469,
+   "end": 11.074
+  },
+  {
+   "id": "l004",
+   "shot": "s03",
+   "speaker": "narrador",
+   "text": "Você lê de novo. Conta os zeros. Seis zeros.",
+   "start": 11.667,
+   "end": 15.572
+  },
+  {
+   "id": "l005",
+   "shot": "s04",
+   "speaker": "narrador",
+   "text": "E aí você faz o que qualquer pessoa faria: pula na cama feito criança.",
+   "start": 16.167,
+   "end": 20.166
+  },
+  {
+   "id": "l006",
+   "shot": "s05",
+   "speaker": "reporter",
+   "text": "Plantão: o Banco Central confirma. Não é golpe, e não é erro do sistema.",
+   "start": 20.767,
+   "end": 24.64
+  },
+  {
+   "id": "l007",
+   "shot": "s06",
+   "speaker": "narrador",
+   "text": "Durante a madrugada, cada brasileiro, do recém-nascido ao bisavô, recebeu exatamente a mesma coisa.",
+   "start": 25.233,
+   "end": 31.148
+  },
+  {
+   "id": "l008",
+   "shot": "s06",
+   "speaker": "narrador",
+   "text": "Duzentos e treze milhões de Pix ao mesmo tempo.",
+   "start": 31.448,
+   "end": 34.648
+  },
+  {
+   "id": "l009",
+   "shot": "s07",
+   "speaker": "narrador",
+   "text": "As regras são simples. O dinheiro é de verdade. Já está na conta. E ninguém precisa devolver.",
+   "start": 35.233,
+   "end": 41.555
+  },
+  {
+   "id": "l010",
+   "shot": "s08",
+   "speaker": "narrador",
+   "text": "E tem um detalhe que, por enquanto, ninguém percebeu: os preços continuam os mesmos de ontem.",
+   "start": 42.167,
+   "end": 48.279
+  },
+  {
+   "id": "l011",
+   "shot": "s09",
+   "speaker": "narrador",
+   "text": "Na primeira hora, parece que você ganhou na loteria. Só que todo mundo ganhou junto.",
+   "start": 48.867,
+   "end": 54.505
+  },
+  {
+   "id": "l012",
+   "shot": "s10",
+   "speaker": "bia",
+   "text": "Eu pedi demissão! Por áudio! De quatro minutos!",
+   "start": 55.1,
+   "end": 57.519
+  },
+  {
+   "id": "l013",
+   "shot": "s11",
+   "speaker": "narrador",
+   "text": "Você abre o aplicativo de compras e enche o carrinho. Televisão, videogame, aquele sofá que você namorava há dois anos.",
+   "start": 58.133,
+   "end": 65.737
+  },
+  {
+   "id": "l014",
+   "shot": "s12",
+   "speaker": "narrador",
+   "text": "Você, e mais cem milhões de pessoas. O aplicativo cai.",
+   "start": 66.333,
+   "end": 70.464
+  },
+  {
+   "id": "l015",
+   "shot": "s12",
+   "speaker": "narrador",
+   "text": "Quando volta, a previsão de entrega é de quarenta e sete dias.",
+   "start": 70.864,
+   "end": 74.837
+  },
+  {
+   "id": "l015b",
+   "shot": "s12b",
+   "speaker": "narrador",
+   "text": "Depois você faz uma coisa que nunca imaginou: quita tudo. O cartão, o cheque especial, as parcelas da moto.",
+   "start": 75.433,
+   "end": 82.24
+  },
+  {
+   "id": "l015c",
+   "shot": "s12b",
+   "speaker": "narrador",
+   "text": "Em dez minutos, você não deve nada pra ninguém.",
+   "start": 82.54,
+   "end": 85.586
+  },
+  {
+   "id": "l016",
+   "shot": "s13",
+   "speaker": "narrador",
+   "text": "Então você sai na rua pra contar pra alguém. Mas a rua inteira já sabe.",
+   "start": 86.2,
+   "end": 91.246
+  },
+  {
+   "id": "l017",
+   "shot": "s13",
+   "speaker": "neide",
+   "text": "Ô, meu filho! Já tô vendo passagem pra Paris!",
+   "start": 91.496,
+   "end": 94.997
+  },
+  {
+   "id": "l018",
+   "shot": "s14",
+   "speaker": "narrador",
+   "text": "Tem gente soltando rojão às nove da manhã. O vizinho do cento e trinta e dois já encomendou uma lancha.",
+   "start": 95.6,
+   "end": 101.854
+  },
+  {
+   "id": "l019",
+   "shot": "s14",
+   "speaker": "narrador",
+   "text": "A cidade fica a quinhentos quilômetros do mar.",
+   "start": 102.154,
+   "end": 104.968
+  },
+  {
+   "id": "l019b",
+   "shot": "s14b",
+   "speaker": "narrador",
+   "text": "Enquanto isso, num condomínio de luxo do outro lado da cidade, quem já era milionário acorda com um problema estranho.",
+   "start": 105.567,
+   "end": 112.244
+  },
+  {
+   "id": "l019c",
+   "shot": "s14b",
+   "speaker": "narrador",
+   "text": "Agora ele é exatamente tão rico quanto o porteiro.",
+   "start": 112.544,
+   "end": 115.561
+  },
+  {
+   "id": "l020",
+   "shot": "s15",
+   "speaker": "narrador",
+   "text": "No ponto de ônibus, ninguém. Nem passageiro, nem ônibus.",
+   "start": 116.167,
+   "end": 119.676
+  },
+  {
+   "id": "l021",
+   "shot": "s15",
+   "speaker": "narrador",
+   "text": "O motorista também ficou milionário. Por que ele trabalharia hoje?",
+   "start": 119.976,
+   "end": 124.328
+  },
+  {
+   "id": "l022",
+   "shot": "s16",
+   "speaker": "rafa",
+   "text": "Hoje não, parceiro. Hoje é praia!",
+   "start": 124.933,
+   "end": 126.95
+  },
+  {
+   "id": "l022b",
+   "shot": "s16b",
+   "speaker": "narrador",
+   "text": "No terceiro dia, todo mundo resolve comprar carro. As concessionárias esvaziam, e as ruas entopem.",
+   "start": 127.533,
+   "end": 134.028
+  },
+  {
+   "id": "l022c",
+   "shot": "s16b",
+   "speaker": "narrador",
+   "text": "Ninguém tem onde estacionar. Mas pelo menos ninguém tem pressa: ninguém está indo trabalhar.",
+   "start": 134.328,
+   "end": 140.886
+  },
+  {
+   "id": "l023",
+   "shot": "s17",
+   "speaker": "narrador",
+   "text": "E ele não é o único. Na segunda-feira seguinte, metade da cidade não aparece pra trabalhar.",
+   "start": 141.5,
+   "end": 147.204
+  },
+  {
+   "id": "l024",
+   "shot": "s18",
+   "speaker": "narrador",
+   "text": "O lixeiro, a caixa do mercado, o entregador, o pedreiro. Todo mundo tem um milhão.",
+   "start": 147.8,
+   "end": 153.278
+  },
+  {
+   "id": "l025",
+   "shot": "s18",
+   "speaker": "narrador",
+   "text": "E ninguém tem mais motivo pra acordar às cinco da manhã.",
+   "start": 153.578,
+   "end": 157.129
+  },
+  {
+   "id": "l026",
+   "shot": "s19",
+   "speaker": "narrador",
+   "text": "Em poucos dias, o lixo começa a se acumular nas calçadas.",
+   "start": 157.733,
+   "end": 161.436
+  },
+  {
+   "id": "l027",
+   "shot": "s19",
+   "speaker": "narrador",
+   "text": "E a sua entrega de quarenta e sete dias? Cancelada. Não tem quem entregue.",
+   "start": 161.736,
+   "end": 166.931
+  },
+  {
+   "id": "l027b",
+   "shot": "s19b",
+   "speaker": "narrador",
+   "text": "E a Bia, aquela do áudio de quatro minutos?",
+   "start": 167.533,
+   "end": 170.121
+  },
+  {
+   "id": "l027c",
+   "shot": "s19b",
+   "speaker": "bia",
+   "text": "Oi, chefe... sobre aquele áudio de ontem...",
+   "start": 170.371,
+   "end": 173.785
+  },
+  {
+   "id": "l027d",
+   "shot": "s19b",
+   "speaker": "narrador",
+   "text": "Ela está tentando desfazer a demissão. Só que a empresa também fechou: o dono ficou milionário.",
+   "start": 174.085,
+   "end": 180.36
+  },
+  {
+   "id": "l028",
+   "shot": "s20",
+   "speaker": "narrador",
+   "text": "Enquanto isso, quem ainda abre as portas percebe uma coisa curiosa.",
+   "start": 180.967,
+   "end": 184.869
+  },
+  {
+   "id": "l029",
+   "shot": "s20",
+   "speaker": "narrador",
+   "text": "Os mercados estão lotados. Todo mundo comprando em dobro, em triplo, e as prateleiras esvaziam antes do almoço.",
+   "start": 185.169,
+   "end": 192.547
+  },
+  {
+   "id": "l030",
+   "shot": "s21",
+   "speaker": "narrador",
+   "text": "Na padaria, o Seu Valdir faz as contas.",
+   "start": 193.133,
+   "end": 195.693
+  },
+  {
+   "id": "l031",
+   "shot": "s21",
+   "speaker": "valdir",
+   "text": "Se todo mundo quer pão e eu só tenho um forno... o pão vai ter que subir, chefe.",
+   "start": 195.893,
+   "end": 201.41
+  },
+  {
+   "id": "l032",
+   "shot": "s22",
+   "speaker": "narrador",
+   "text": "E sobe. De oitenta centavos pra cinco reais. De cinco pra cinquenta.",
+   "start": 202.0,
+   "end": 207.488
+  },
+  {
+   "id": "l033",
+   "shot": "s23",
+   "speaker": "valdir",
+   "text": "O pão francês hoje tá novecentos reais, chefe.",
+   "start": 208.1,
+   "end": 210.963
+  },
+  {
+   "id": "l034",
+   "shot": "s24",
+   "speaker": "narrador",
+   "text": "Porque, quando todo mundo tem um milhão, ninguém tem um milhão.",
+   "start": 211.567,
+   "end": 215.832
+  },
+  {
+   "id": "l035",
+   "shot": "s25",
+   "speaker": "narrador",
+   "text": "Apareceram do nada mais de duzentos e treze trilhões de reais. Quase dezessete vezes tudo o que o Brasil produziu no ano passado inteiro.",
+   "start": 216.433,
+   "end": 225.153
+  },
+  {
+   "id": "l036",
+   "shot": "s26",
+   "speaker": "narrador",
+   "text": "Só que a quantidade de pão, de casa, de carro e de gente disposta a trabalhar continua a mesma. Isso tem nome: inflação.",
+   "start": 225.767,
+   "end": 233.81
+  },
+  {
+   "id": "l037",
+   "shot": "s27",
+   "speaker": "narrador",
+   "text": "Pensa numa gangorra. De um lado, o dinheiro. Do outro, as coisas que dá pra comprar.",
+   "start": 234.4,
+   "end": 239.984
+  },
+  {
+   "id": "l038",
+   "shot": "s27",
+   "speaker": "narrador",
+   "text": "Quando só um lado fica pesado, o preço é que paga a diferença.",
+   "start": 240.234,
+   "end": 244.635
+  },
+  {
+   "id": "l038b",
+   "shot": "s27b",
+   "speaker": "narrador",
+   "text": "E a inflação não pesa igual pra todo mundo.",
+   "start": 245.233,
+   "end": 247.877
+  },
+  {
+   "id": "l038c",
+   "shot": "s27b",
+   "speaker": "narrador",
+   "text": "Quem devia dinheiro sai ganhando: a dívida fica do mesmo tamanho, e o dinheiro fica fácil.",
+   "start": 248.177,
+   "end": 253.582
+  },
+  {
+   "id": "l038d",
+   "shot": "s27b",
+   "speaker": "narrador",
+   "text": "Quem tinha guardado, perde: a poupança de uma vida inteira vale cada vez menos.",
+   "start": 253.882,
+   "end": 259.014
+  },
+  {
+   "id": "l038e",
+   "shot": "s27c",
+   "speaker": "narrador",
+   "text": "E lá fora, ninguém ganhou um milhão. Pro resto do mundo, o real passa a valer cada vez menos.",
+   "start": 259.6,
+   "end": 265.639
+  },
+  {
+   "id": "l038f",
+   "shot": "s27c",
+   "speaker": "narrador",
+   "text": "Tudo o que é importado, celular, remédio, peça de carro, dispara junto.",
+   "start": 265.939,
+   "end": 271.576
+  },
+  {
+   "id": "l039",
+   "shot": "s28",
+   "speaker": "narrador",
+   "text": "Uma semana depois, chega o boleto do aluguel.",
+   "start": 272.167,
+   "end": 274.724
+  },
+  {
+   "id": "l040",
+   "shot": "s29",
+   "speaker": "narrador",
+   "text": "Trezentos mil reais.",
+   "start": 275.333,
+   "end": 277.032
+  },
+  {
+   "id": "l041",
+   "shot": "s30",
+   "speaker": "narrador",
+   "text": "E é aí que a ficha cai. O seu milhão ainda está lá, intacto.",
+   "start": 277.633,
+   "end": 281.963
+  },
+  {
+   "id": "l042",
+   "shot": "s30",
+   "speaker": "narrador",
+   "text": "Mas compra o que vinte mil compravam na semana passada.",
+   "start": 282.263,
+   "end": 285.514
+  },
+  {
+   "id": "l043",
+   "shot": "s31",
+   "speaker": "narrador",
+   "text": "O Seu João, o bisavô da esquina, já viu esse filme.",
+   "start": 286.1,
+   "end": 289.005
+  },
+  {
+   "id": "l044",
+   "shot": "s31",
+   "speaker": "joao",
+   "text": "Meu filho, eu vivi os anos oitenta. A gente corria pro mercado no dia do pagamento, antes da maquininha passar.",
+   "start": 289.205,
+   "end": 299.061
+  },
+  {
+   "id": "l045",
+   "shot": "s32",
+   "speaker": "narrador",
+   "text": "Ele está falando da maquininha de remarcar preço. No auge da hiperinflação brasileira, os preços eram trocados no supermercado mais de uma vez por dia.",
+   "start": 299.667,
+   "end": 310.197
+  },
+  {
+   "id": "l046",
+   "shot": "s33",
+   "speaker": "narrador",
+   "text": "Em mil novecentos e noventa e três, a inflação do ano passou de dois mil e quatrocentos por cento.",
+   "start": 310.8,
+   "end": 316.437
+  },
+  {
+   "id": "l047",
+   "shot": "s34",
+   "speaker": "narrador",
+   "text": "E agora o filme se repete, só que mais rápido. Assim que o dinheiro cai na conta, todo mundo corre pra gastar antes que ele perca o valor.",
+   "start": 317.033,
+   "end": 325.216
+  },
+  {
+   "id": "l048",
+   "shot": "s35",
+   "speaker": "narrador",
+   "text": "Algumas pessoas desistem do dinheiro de vez.",
+   "start": 325.8,
+   "end": 328.617
+  },
+  {
+   "id": "l049",
+   "shot": "s35",
+   "speaker": "neide",
+   "text": "Troco uma dúzia de ovos por uma faxina! Quem quer?",
+   "start": 328.817,
+   "end": 332.445
+  },
+  {
+   "id": "l050",
+   "shot": "s36",
+   "speaker": "narrador",
+   "text": "O Théo, de nove anos, troca o videogame novo por três pacotes de biscoito.",
+   "start": 333.033,
+   "end": 337.592
+  },
+  {
+   "id": "l051",
+   "shot": "s36",
+   "speaker": "narrador",
+   "text": "E acha que fez um ótimo negócio. E fez.",
+   "start": 337.842,
+   "end": 341.306
+  },
+  {
+   "id": "l051b",
+   "shot": "s36b",
+   "speaker": "narrador",
+   "text": "Na padaria, a farinha acaba. O moinho não tem funcionário. O caminhão não tem motorista.",
+   "start": 341.9,
+   "end": 347.673
+  },
+  {
+   "id": "l051c",
+   "shot": "s36b",
+   "speaker": "valdir",
+   "text": "Fechado, chefe. Sem farinha, sem pão.",
+   "start": 347.923,
+   "end": 350.757
+  },
+  {
+   "id": "l052",
+   "shot": "s37",
+   "speaker": "narrador",
+   "text": "No mercado, o funcionário passa com a maquininha de etiqueta. De hora em hora.",
+   "start": 351.367,
+   "end": 356.271
+  },
+  {
+   "id": "l053",
+   "shot": "s38",
+   "speaker": "narrador",
+   "text": "Três semanas depois do Pix, o seu milhão inteiro paga uma compra de mês no mercado. Uma.",
+   "start": 356.867,
+   "end": 362.965
+  },
+  {
+   "id": "l054",
+   "shot": "s39",
+   "speaker": "reporter",
+   "text": "Plantão: o governo anuncia medidas de emergência para conter a disparada dos preços.",
+   "start": 363.567,
+   "end": 368.204
+  },
+  {
+   "id": "l055",
+   "shot": "s40",
+   "speaker": "narrador",
+   "text": "O país inteiro fica em suspenso. Ninguém sabe quanto vai custar o almoço de amanhã.",
+   "start": 368.8,
+   "end": 374.426
+  },
+  {
+   "id": "l055b",
+   "shot": "s40b",
+   "speaker": "narrador",
+   "text": "Começam as filas. Fila pro gás, fila pro arroz, fila pra qualquer coisa que ainda tenha na prateleira.",
+   "start": 375.033,
+   "end": 380.686
+  },
+  {
+   "id": "l055c",
+   "shot": "s40b",
+   "speaker": "narrador",
+   "text": "Você tem um milhão de reais, e passa duas horas numa fila por um pacote de feijão.",
+   "start": 381.036,
+   "end": 387.155
+  },
+  {
+   "id": "l056",
+   "shot": "s41",
+   "speaker": "narrador",
+   "text": "Mas o Brasil já passou por algo parecido. Entre mil novecentos e oitenta e seis e mil novecentos e noventa e quatro, o país trocou de moeda cinco vezes.",
+   "start": 387.767,
+   "end": 397.557
+  },
+  {
+   "id": "l057",
+   "shot": "s42",
+   "speaker": "narrador",
+   "text": "A saída, naquela época, foi o Plano Real. Dois mil setecentos e cinquenta cruzeiros reais viraram um real.",
+   "start": 398.167,
+   "end": 404.925
+  },
+  {
+   "id": "l058",
+   "shot": "s42",
+   "speaker": "narrador",
+   "text": "E os preços finalmente pararam de correr.",
+   "start": 405.225,
+   "end": 408.02
+  },
+  {
+   "id": "l059",
+   "shot": "s43",
+   "speaker": "narrador",
+   "text": "Na nossa história, o governo faz algo parecido. Uma moeda nova, com menos zeros, e uma regra rígida: nada de dinheiro surgindo do nada.",
+   "start": 408.633,
+   "end": 417.317
+  },
+  {
+   "id": "l060",
+   "shot": "s44",
+   "speaker": "narrador",
+   "text": "O seu milhão vira mil reais novos. Mais ou menos o que ele vale de verdade.",
+   "start": 417.933,
+   "end": 423.02
+  },
+  {
+   "id": "l061",
+   "shot": "s45",
+   "speaker": "narrador",
+   "text": "Aos poucos, a vida volta ao normal. O motorista volta pro ônibus.",
+   "start": 423.633,
+   "end": 427.519
+  },
+  {
+   "id": "l062",
+   "shot": "s45",
+   "speaker": "rafa",
+   "text": "Bom dia! A praia era boa, mas não pagava o aluguel.",
+   "start": 427.719,
+   "end": 430.673
+  },
+  {
+   "id": "l063",
+   "shot": "s46",
+   "speaker": "narrador",
+   "text": "O Seu Valdir volta a vender pão por oitenta centavos. Novos.",
+   "start": 431.267,
+   "end": 435.722
+  },
+  {
+   "id": "l064",
+   "shot": "s46",
+   "speaker": "valdir",
+   "text": "Bom dia, chefe! Pão quentinho!",
+   "start": 435.922,
+   "end": 437.904
+  },
+  {
+   "id": "l064b",
+   "shot": "s46b",
+   "speaker": "narrador",
+   "text": "O lixeiro volta. A caixa do mercado volta. A Bia arruma um emprego novo.",
+   "start": 438.5,
+   "end": 442.815
+  },
+  {
+   "id": "l064c",
+   "shot": "s46b",
+   "speaker": "narrador",
+   "text": "E promete nunca mais mandar áudio de quatro minutos.",
+   "start": 443.115,
+   "end": 446.348
+  },
+  {
+   "id": "l065",
+   "shot": "s47",
+   "speaker": "narrador",
+   "text": "E você aprende uma coisa que nenhuma notificação de banco ensina:",
+   "start": 446.933,
+   "end": 451.212
+  },
+  {
+   "id": "l066",
+   "shot": "s47",
+   "speaker": "narrador",
+   "text": "dinheiro só vale alguma coisa porque existe trabalho, pão, e gente do outro lado do balcão.",
+   "start": 451.562,
+   "end": 457.693
+  },
+  {
+   "id": "l067",
+   "shot": "s48",
+   "speaker": "narrador",
+   "text": "Um mês depois, numa terça-feira qualquer, você acorda com o celular vibrando.",
+   "start": 458.7,
+   "end": 463.918
+  },
+  {
+   "id": "l068",
+   "shot": "s49",
+   "speaker": "narrador",
+   "text": "Pix recebido. Um milhão de reais.",
+   "start": 464.533,
+   "end": 467.981
+  },
+  {
+   "id": "l069",
+   "shot": "s50",
+   "speaker": "narrador",
+   "text": "E pela janela, você escuta duzentos e treze milhões de celulares vibrando ao mesmo tempo.",
+   "start": 468.567,
+   "end": 474.768
+  },
+  {
+   "id": "l070",
+   "shot": "s51",
+   "speaker": "voce",
+   "text": "De novo não...",
+   "start": 475.367,
+   "end": 476.518
+  }
+ ],
+ "sfx": [
+  {
+   "name": "phone_buzz",
+   "at": 0.1,
+   "shot": "s01"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 2.3,
+   "shot": "s01"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 4.606,
+   "shot": "s01"
+  },
+  {
+   "name": "whoosh",
+   "at": 5.35,
+   "shot": "s01"
+  },
+  {
+   "name": "notification",
+   "at": 6.8,
+   "shot": "s02"
+  },
+  {
+   "name": "riser",
+   "at": 8.069,
+   "shot": "s02"
+  },
+  {
+   "name": "kaching",
+   "at": 10.874,
+   "shot": "s02"
+  },
+  {
+   "name": "sparkle",
+   "at": 10.974,
+   "shot": "s02"
+  },
+  {
+   "name": "tick",
+   "at": 12.867,
+   "shot": "s03"
+  },
+  {
+   "name": "tick",
+   "at": 13.267,
+   "shot": "s03"
+  },
+  {
+   "name": "tick",
+   "at": 13.667,
+   "shot": "s03"
+  },
+  {
+   "name": "pop",
+   "at": 14.972,
+   "shot": "s03"
+  },
+  {
+   "name": "boing",
+   "at": 18.367,
+   "shot": "s04"
+  },
+  {
+   "name": "boing",
+   "at": 19.167,
+   "shot": "s04"
+  },
+  {
+   "name": "boing",
+   "at": 19.967,
+   "shot": "s04"
+  },
+  {
+   "name": "riser",
+   "at": 20.567,
+   "shot": "s05"
+  },
+  {
+   "name": "ding",
+   "at": 20.767,
+   "shot": "s05"
+  },
+  {
+   "name": "notification",
+   "at": 25.533,
+   "shot": "s06"
+  },
+  {
+   "name": "notification",
+   "at": 26.333,
+   "shot": "s06"
+  },
+  {
+   "name": "notification",
+   "at": 27.033,
+   "shot": "s06"
+  },
+  {
+   "name": "notification",
+   "at": 31.448,
+   "shot": "s06"
+  },
+  {
+   "name": "crowd",
+   "at": 31.448,
+   "shot": "s06"
+  },
+  {
+   "name": "pop",
+   "at": 37.133,
+   "shot": "s07"
+  },
+  {
+   "name": "pop",
+   "at": 38.333,
+   "shot": "s07"
+  },
+  {
+   "name": "pop",
+   "at": 39.333,
+   "shot": "s07"
+  },
+  {
+   "name": "whoosh_down",
+   "at": 46.779,
+   "shot": "s08"
+  },
+  {
+   "name": "impact",
+   "at": 48.179,
+   "shot": "s08"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 54.305,
+   "shot": "s09"
+  },
+  {
+   "name": "pop",
+   "at": 55.0,
+   "shot": "s10"
+  },
+  {
+   "name": "record_scratch",
+   "at": 57.419,
+   "shot": "s10"
+  },
+  {
+   "name": "click",
+   "at": 60.733,
+   "shot": "s11"
+  },
+  {
+   "name": "coin",
+   "at": 61.533,
+   "shot": "s11"
+  },
+  {
+   "name": "click",
+   "at": 62.433,
+   "shot": "s11"
+  },
+  {
+   "name": "coin",
+   "at": 63.033,
+   "shot": "s11"
+  },
+  {
+   "name": "click",
+   "at": 64.533,
+   "shot": "s11"
+  },
+  {
+   "name": "coin",
+   "at": 65.133,
+   "shot": "s11"
+  },
+  {
+   "name": "slide_down",
+   "at": 69.864,
+   "shot": "s12"
+  },
+  {
+   "name": "pop",
+   "at": 73.064,
+   "shot": "s12"
+  },
+  {
+   "name": "kaching",
+   "at": 78.833,
+   "shot": "s12b"
+  },
+  {
+   "name": "kaching",
+   "at": 79.833,
+   "shot": "s12b"
+  },
+  {
+   "name": "kaching",
+   "at": 81.033,
+   "shot": "s12b"
+  },
+  {
+   "name": "sparkle",
+   "at": 83.54,
+   "shot": "s12b"
+  },
+  {
+   "name": "gate",
+   "at": 86.0,
+   "shot": "s13"
+  },
+  {
+   "name": "footsteps",
+   "at": 86.9,
+   "shot": "s13"
+  },
+  {
+   "name": "pop",
+   "at": 91.496,
+   "shot": "s13"
+  },
+  {
+   "name": "boom",
+   "at": 96.2,
+   "shot": "s14"
+  },
+  {
+   "name": "cheer",
+   "at": 96.4,
+   "shot": "s14"
+  },
+  {
+   "name": "boom",
+   "at": 97.2,
+   "shot": "s14"
+  },
+  {
+   "name": "record_scratch",
+   "at": 101.954,
+   "shot": "s14"
+  },
+  {
+   "name": "pop",
+   "at": 113.144,
+   "shot": "s14b"
+  },
+  {
+   "name": "pop",
+   "at": 113.744,
+   "shot": "s14b"
+  },
+  {
+   "name": "tick",
+   "at": 116.367,
+   "shot": "s15"
+  },
+  {
+   "name": "tick",
+   "at": 117.367,
+   "shot": "s15"
+  },
+  {
+   "name": "tick",
+   "at": 118.367,
+   "shot": "s15"
+  },
+  {
+   "name": "footsteps",
+   "at": 119.776,
+   "shot": "s15"
+  },
+  {
+   "name": "swish",
+   "at": 126.95,
+   "shot": "s16"
+  },
+  {
+   "name": "car_horn",
+   "at": 130.533,
+   "shot": "s16b"
+  },
+  {
+   "name": "car_horn",
+   "at": 131.133,
+   "shot": "s16b"
+  },
+  {
+   "name": "car_horn",
+   "at": 131.933,
+   "shot": "s16b"
+  },
+  {
+   "name": "whoosh",
+   "at": 141.4,
+   "shot": "s17"
+  },
+  {
+   "name": "pop",
+   "at": 148.0,
+   "shot": "s18"
+  },
+  {
+   "name": "pop",
+   "at": 148.8,
+   "shot": "s18"
+  },
+  {
+   "name": "pop",
+   "at": 149.8,
+   "shot": "s18"
+  },
+  {
+   "name": "pop",
+   "at": 150.7,
+   "shot": "s18"
+  },
+  {
+   "name": "pop",
+   "at": 158.233,
+   "shot": "s19"
+  },
+  {
+   "name": "pop",
+   "at": 158.933,
+   "shot": "s19"
+  },
+  {
+   "name": "pop",
+   "at": 159.633,
+   "shot": "s19"
+  },
+  {
+   "name": "notification",
+   "at": 163.236,
+   "shot": "s19"
+  },
+  {
+   "name": "slide_down",
+   "at": 164.136,
+   "shot": "s19"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 167.433,
+   "shot": "s19b"
+  },
+  {
+   "name": "record_scratch",
+   "at": 176.285,
+   "shot": "s19b"
+  },
+  {
+   "name": "crowd",
+   "at": 180.967,
+   "shot": "s20"
+  },
+  {
+   "name": "pop",
+   "at": 188.769,
+   "shot": "s20"
+  },
+  {
+   "name": "pop",
+   "at": 189.369,
+   "shot": "s20"
+  },
+  {
+   "name": "pop",
+   "at": 189.969,
+   "shot": "s20"
+  },
+  {
+   "name": "click",
+   "at": 194.133,
+   "shot": "s21"
+  },
+  {
+   "name": "click",
+   "at": 194.433,
+   "shot": "s21"
+  },
+  {
+   "name": "click",
+   "at": 194.733,
+   "shot": "s21"
+  },
+  {
+   "name": "slide_up",
+   "at": 204.3,
+   "shot": "s22"
+  },
+  {
+   "name": "slide_up",
+   "at": 206.888,
+   "shot": "s22"
+  },
+  {
+   "name": "impact",
+   "at": 210.563,
+   "shot": "s23"
+  },
+  {
+   "name": "record_scratch",
+   "at": 210.613,
+   "shot": "s23"
+  },
+  {
+   "name": "pop",
+   "at": 211.867,
+   "shot": "s24"
+  },
+  {
+   "name": "slide_down",
+   "at": 215.031,
+   "shot": "s24"
+  },
+  {
+   "name": "whoosh",
+   "at": 216.433,
+   "shot": "s25"
+  },
+  {
+   "name": "coin",
+   "at": 216.933,
+   "shot": "s25"
+  },
+  {
+   "name": "pop",
+   "at": 221.033,
+   "shot": "s25"
+  },
+  {
+   "name": "slide_up",
+   "at": 221.633,
+   "shot": "s25"
+  },
+  {
+   "name": "pop",
+   "at": 226.767,
+   "shot": "s26"
+  },
+  {
+   "name": "pop",
+   "at": 227.367,
+   "shot": "s26"
+  },
+  {
+   "name": "pop",
+   "at": 227.967,
+   "shot": "s26"
+  },
+  {
+   "name": "boom",
+   "at": 233.11,
+   "shot": "s26"
+  },
+  {
+   "name": "coin",
+   "at": 237.0,
+   "shot": "s27"
+  },
+  {
+   "name": "impact",
+   "at": 241.134,
+   "shot": "s27"
+  },
+  {
+   "name": "coin",
+   "at": 248.677,
+   "shot": "s27b"
+  },
+  {
+   "name": "slide_up",
+   "at": 250.677,
+   "shot": "s27b"
+  },
+  {
+   "name": "slide_down",
+   "at": 255.682,
+   "shot": "s27b"
+  },
+  {
+   "name": "whoosh",
+   "at": 259.5,
+   "shot": "s27c"
+  },
+  {
+   "name": "slide_up",
+   "at": 266.939,
+   "shot": "s27c"
+  },
+  {
+   "name": "slide_up",
+   "at": 267.939,
+   "shot": "s27c"
+  },
+  {
+   "name": "slide_up",
+   "at": 268.939,
+   "shot": "s27c"
+  },
+  {
+   "name": "door",
+   "at": 272.267,
+   "shot": "s28"
+  },
+  {
+   "name": "notification",
+   "at": 274.124,
+   "shot": "s28"
+  },
+  {
+   "name": "impact",
+   "at": 275.333,
+   "shot": "s29"
+  },
+  {
+   "name": "click",
+   "at": 303.067,
+   "shot": "s32"
+  },
+  {
+   "name": "click",
+   "at": 303.367,
+   "shot": "s32"
+  },
+  {
+   "name": "click",
+   "at": 305.667,
+   "shot": "s32"
+  },
+  {
+   "name": "click",
+   "at": 305.967,
+   "shot": "s32"
+  },
+  {
+   "name": "riser",
+   "at": 311.3,
+   "shot": "s33"
+  },
+  {
+   "name": "impact",
+   "at": 316.137,
+   "shot": "s33"
+  },
+  {
+   "name": "footsteps",
+   "at": 319.033,
+   "shot": "s34"
+  },
+  {
+   "name": "crowd",
+   "at": 319.033,
+   "shot": "s34"
+  },
+  {
+   "name": "pop",
+   "at": 328.817,
+   "shot": "s35"
+  },
+  {
+   "name": "swish",
+   "at": 335.533,
+   "shot": "s36"
+  },
+  {
+   "name": "sparkle",
+   "at": 341.006,
+   "shot": "s36"
+  },
+  {
+   "name": "door",
+   "at": 347.523,
+   "shot": "s36b"
+  },
+  {
+   "name": "impact",
+   "at": 350.557,
+   "shot": "s36b"
+  },
+  {
+   "name": "click",
+   "at": 353.167,
+   "shot": "s37"
+  },
+  {
+   "name": "click",
+   "at": 353.467,
+   "shot": "s37"
+  },
+  {
+   "name": "click",
+   "at": 353.767,
+   "shot": "s37"
+  },
+  {
+   "name": "click",
+   "at": 355.871,
+   "shot": "s37"
+  },
+  {
+   "name": "click",
+   "at": 356.171,
+   "shot": "s37"
+  },
+  {
+   "name": "kaching",
+   "at": 360.067,
+   "shot": "s38"
+  },
+  {
+   "name": "slide_down",
+   "at": 360.867,
+   "shot": "s38"
+  },
+  {
+   "name": "impact",
+   "at": 362.665,
+   "shot": "s38"
+  },
+  {
+   "name": "riser",
+   "at": 363.367,
+   "shot": "s39"
+  },
+  {
+   "name": "ding",
+   "at": 363.567,
+   "shot": "s39"
+  },
+  {
+   "name": "car_horn",
+   "at": 369.8,
+   "shot": "s40"
+  },
+  {
+   "name": "car_horn",
+   "at": 371.2,
+   "shot": "s40"
+  },
+  {
+   "name": "crowd",
+   "at": 374.933,
+   "shot": "s40b"
+  },
+  {
+   "name": "tick",
+   "at": 382.036,
+   "shot": "s40b"
+  },
+  {
+   "name": "tick",
+   "at": 383.036,
+   "shot": "s40b"
+  },
+  {
+   "name": "tick",
+   "at": 384.036,
+   "shot": "s40b"
+  },
+  {
+   "name": "pop",
+   "at": 391.967,
+   "shot": "s41"
+  },
+  {
+   "name": "pop",
+   "at": 392.667,
+   "shot": "s41"
+  },
+  {
+   "name": "pop",
+   "at": 393.367,
+   "shot": "s41"
+  },
+  {
+   "name": "pop",
+   "at": 394.067,
+   "shot": "s41"
+  },
+  {
+   "name": "pop",
+   "at": 394.767,
+   "shot": "s41"
+  },
+  {
+   "name": "whoosh",
+   "at": 400.667,
+   "shot": "s42"
+  },
+  {
+   "name": "sparkle",
+   "at": 404.525,
+   "shot": "s42"
+  },
+  {
+   "name": "pop",
+   "at": 411.633,
+   "shot": "s43"
+  },
+  {
+   "name": "impact",
+   "at": 416.317,
+   "shot": "s43"
+  },
+  {
+   "name": "slide_down",
+   "at": 418.533,
+   "shot": "s44"
+  },
+  {
+   "name": "bus_brake",
+   "at": 425.233,
+   "shot": "s45"
+  },
+  {
+   "name": "kaching",
+   "at": 437.704,
+   "shot": "s46"
+  },
+  {
+   "name": "footsteps",
+   "at": 438.6,
+   "shot": "s46b"
+  },
+  {
+   "name": "pop",
+   "at": 446.048,
+   "shot": "s46b"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 461.7,
+   "shot": "s48"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 463.718,
+   "shot": "s48"
+  },
+  {
+   "name": "notification",
+   "at": 464.833,
+   "shot": "s49"
+  },
+  {
+   "name": "riser",
+   "at": 465.033,
+   "shot": "s49"
+  },
+  {
+   "name": "impact",
+   "at": 467.981,
+   "shot": "s49"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 469.967,
+   "shot": "s50"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 470.367,
+   "shot": "s50"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 470.767,
+   "shot": "s50"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 471.167,
+   "shot": "s50"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 471.567,
+   "shot": "s50"
+  },
+  {
+   "name": "crowd",
+   "at": 470.567,
+   "shot": "s50"
+  },
+  {
+   "name": "slide_down",
+   "at": 476.718,
+   "shot": "s51"
+  }
+ ]
+}

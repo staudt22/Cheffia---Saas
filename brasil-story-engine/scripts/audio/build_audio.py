@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from tts import synth, load_voices, resample, SR  # noqa: E402
 from sfx import render_sfx, AMBIENCES  # noqa: E402
 from music import render_cues  # noqa: E402
+from expressive import strip_tags  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 AUDIO_EXT = (".wav", ".mp3", ".m4a", ".ogg", ".flac", ".aac")
@@ -85,6 +86,8 @@ def build(ep_id: str):
     (gen / "stems").mkdir(parents=True, exist_ok=True)
     audio_in = ep / "audio_in"
     voices = load_voices()
+    for k, v in script.get("voiceDirection", {}).get("voices", {}).items():
+        voices["voices"][k] = {**voices["voices"].get(k, {}), **v}
     D = {"pause": 0.22, "shotPadStart": 0.25, "shotPadEnd": 0.35, "minShot": 1.5, **script.get("defaults", {})}
 
     lines_all = [ln for s in script["shots"] for ln in s.get("lines", [])]
@@ -111,7 +114,7 @@ def build(ep_id: str):
         r = rms(y[np.abs(y) > 0.01]) or 1e-3
         y = np.clip(y * (db(-18) / r), -0.98, 0.98)
         clips[ln["id"]] = y.astype(np.float32)
-        print(f"  {ln['id']:>5} {len(y) / SR:5.2f}s [{src}] {ln.get('speaker', 'narrador')}: {ln['text'][:60]}")
+        print(f"  {ln['id']:>5} {len(y) / SR:5.2f}s [{src}] {ln.get('speaker', 'narrador')}: {strip_tags(ln['text'])[:60]}")
 
     # ---------------------------------------------------------------- timeline
     t = 0.0
@@ -125,7 +128,7 @@ def build(ep_id: str):
             st = cur
             en = st + len(clips[ln["id"]]) / SR
             line_times[ln["id"]] = (st, en)
-            lines_tl.append({"id": ln["id"], "shot": s["id"], "speaker": ln.get("speaker", voices["default"]), "text": ln["text"], "start": round(st, 3), "end": round(en, 3)})
+            lines_tl.append({"id": ln["id"], "shot": s["id"], "speaker": ln.get("speaker", voices["default"]), "text": strip_tags(ln["text"]), "start": round(st, 3), "end": round(en, 3)})
             cur = en + float(ln.get("pauseAfter", D["pause"]))
         if s.get("lines"):
             cur -= float(s["lines"][-1].get("pauseAfter", D["pause"]))
@@ -217,8 +220,29 @@ def build(ep_id: str):
                 "lines": lines_tl, "sfx": [{"name": f["name"], "at": f["at"], "shot": f["shot"]} for f in sfx_tl]}
     (gen / "timeline.json").write_text(json.dumps(timeline, ensure_ascii=False, indent=1))
     write_srt(lines_tl, gen / "subtitles.srt")
+    export_expressive(script, gen / "narracao_expressiva.txt")
     print(f"✔ áudio: {total:.1f}s · {len(lines_tl)} falas · {len(sfx_tl)} efeitos · {len(cues)} trechos de música → {out.relative_to(ROOT)}")
     return timeline
+
+
+def export_expressive(script, path: Path):
+    """Roteiro pronto para colar no ElevenLabs / MiniMax: direção de voz + falas com as indicações."""
+    vd = script.get("voiceDirection", {})
+    out = []
+    if vd.get("cena"):
+        out.append(f"Cena: {vd['cena']}")
+    if vd.get("contexto"):
+        out.append(f"Contexto da amostra: {vd['contexto']}")
+    out.append("")
+    last = None
+    for s in script["shots"]:
+        for ln in s.get("lines", []):
+            sp = ln.get("speaker", "narrador")
+            if sp != "narrador" or last not in (None, "narrador"):
+                out.append(f"\n{sp.upper()}:")
+            out.append(ln["text"])
+            last = sp
+    path.write_text("\n".join(out).strip() + "\n", encoding="utf-8")
 
 
 def fmt(t):
