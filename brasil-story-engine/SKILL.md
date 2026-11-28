@@ -14,7 +14,7 @@ Repositório **staudt22/Cheffia---Saas**, branch **`brasil-story-engine`**, past
 1. Se a pasta já existir no ambiente (procure por `brasil-story-engine/package.json`), use-a.
 2. Senão: `git clone -b brasil-story-engine --depth 1 https://github.com/staudt22/Cheffia---Saas bse-repo && cd bse-repo/brasil-story-engine`.
 3. Primeira vez: `bash scripts/setup.sh` (npm, libs Python, modelos de voz Kokoro). Se o Chrome do sistema for usado: `export BSE_CHROME=$(which google-chrome || which chromium)`.
-4. Antes de escrever código, leia `docs/GUIA_DE_ESTILO.md` (**guia visual oficial — base de tudo**), `docs/ENGINE.md` (API), `docs/ESTILO.md` (escrita e elenco) e `docs/PRODUCAO.md` (fases). O episódio `episodes/um-milhao/` é o exemplo de referência: copie os padrões dele.
+4. Antes de escrever código, leia `docs/GUIA_DE_ESTILO.md` (**guia visual oficial — base de tudo**), `docs/ENGINE.md` (API), `docs/ESTILO.md` (escrita e elenco) e `docs/PRODUCAO.md` (fases). Os episódios `episodes/um-milhao-longo/` (8 min, 60 cenas) e `episodes/um-milhao/` (piloto) são os exemplos de referência: copie os padrões deles.
 
 ## Regras fixas
 
@@ -47,7 +47,7 @@ Se ninguém responder, siga a leitura mais razoável e diga qual foi.
 6. **ANIMAÇÃO** → movimento em toda cena (caminhar, gesticular, olhar, mudar expressão na palavra certa, mexer objetos, câmera, luz). Alterne plano geral, médio, close, detalhe, pan, zoom e tracking. Cortes só quando a narrativa muda. Teste com `npm run render -- <slug> --draft`.
 7. **RENDER** → `npm run render -- <slug>` (1920×1080, 30 fps, AAC estéreo).
 8. **REVISÃO** → `python3 scripts/review.py <slug>`, mais amostras de frames do MP4 (`ffmpeg -ss T -i out/<slug>/<slug>.mp4 -frames:v 1 x.jpg` a cada ~5 s, ver com Read). Corrija, renderize de novo e repita até o `review.md` sair limpo.
-9. **ENTREGA** → `npm run deliver -- <slug>`. Envie ao usuário (SendUserFile), **sempre**: o MP4 em qualidade máxima (tamanho não é problema), os **MP3** `<slug>_audio-completo.mp3` e `<slug>_so-narracao.mp3`, `thumbnail.png`, `<slug>.pt-BR.srt`, `roteiro.md`, `narracao_expressiva.txt`, `youtube.txt` e o storyboard. Faça commit e push do episódio (script, shots, meta, timeline) na branch `brasil-story-engine`. Arquivos gerados pesados ficam fora do git.
+9. **ENTREGA** → `npm run deliver -- <slug>`. Envie ao usuário (SendUserFile com `display: "attach"`, para virar download), **sempre**: o MP4 em qualidade máxima (tamanho não é problema), os **MP3** `<slug>_audio-completo.mp3` e `<slug>_so-narracao.mp3`, `thumbnail.png`, `<slug>.pt-BR.srt`, `roteiro.md`, `narracao_expressiva.txt`, `youtube.txt` e o storyboard. Faça commit e push do episódio (script, shots, meta, timeline) na branch `brasil-story-engine`. Arquivos gerados pesados ficam fora do git.
 
 Atalho, depois de prontos o roteiro e as cenas: `npm run make -- <slug>`.
 
